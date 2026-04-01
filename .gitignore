@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# Logs and runtime artifacts
+*.log
+logs/app.log
+
+# Data artifacts
+*.sqlite3
+data/uploads/**
+!data/uploads/.gitkeep
+data/vector_store/**
+!data/vector_store/.gitkeep
+
+# Node
+node_modules/
+frontend/dist/
+
+# Environment
+.env
+backend/.env
+
+# OS
+.DS_Store
+Thumbs.db
