@@ -1,39 +1,41 @@
 # Personalized Study Assistant AI
 
-A full local-first AI learning product that ingests study content from multiple formats and turns it into structured learning workflows: summary, topics, recommendations, quizzes, answer evaluation, and grounded Q&A chat.
+Personalized Study Assistant AI is a local-first learning system that ingests files and source links, extracts knowledge, and provides an end-to-end learning workflow with summaries, topic understanding, recommendations, quizzes, evaluation, and RAG chat.
 
-Backend runtime uses Flask (adapted from the preferred FastAPI stack) to ensure reliable installation on Python 3.14 in CPU-only environments.
+## What This Project Delivers
 
-## Features
-
-- Multi-format ingestion
-  - PDF, TXT, Markdown
-  - Images with OCR (Tesseract)
-  - Audio transcription (CPU local, faster-whisper fallback)
-  - Video extraction with subtitle-stream fallback, then audio transcription (ffmpeg + faster-whisper)
-  - URL ingestion (article pages, PDF URLs, YouTube with captions)
-  - ZIP archive recursive ingestion
-- Processing pipeline
-  - Text normalization and chunking
-  - Structured summary generation
-  - Key topic extraction
-  - Learning resource recommendations
-- Retrieval system
-  - Local embeddings
-  - Persisted local vector index per session
-  - RAG retrieval for chatbot answers
-- Assessment system
+- Multi-source ingestion:
+  - Files: PDF, TXT, Markdown, images, audio, video, ZIP
+  - Links: article pages, PDF URLs, YouTube/video/audio URLs
+  - User-selected source content type for URL ingestion (auto/video/audio/pdf/image/zip/text)
+- Knowledge extraction:
+  - OCR (optional local dependency)
+  - Video/audio transcription with CPU-friendly fallback (faster-whisper)
+  - Topic extraction and structured summarization
+- Learning expansion:
+  - Topic-driven recommendation engine (not generic hardcoded links)
+  - Multimedia discovery links (tutorials, lectures, research)
+- Self-assessment:
   - Quiz generation
-  - Quiz answer evaluation with reasoning and per-question scoring
-- Frontend web application
-  - Session-aware, responsive, modern UI
-  - Upload, insight dashboard, quiz workflow, chat assistant
+  - Per-answer evaluation with reasoning
+- RAG assistant:
+  - Session-aware chat over ingested material
 
-## Architecture
+## Stack
 
-See [docs/architecture.md](docs/architecture.md) for module and data-flow details.
+- Backend: Flask + Python
+- Frontend: React + Vite
+- Retrieval: local persisted vector index (session-scoped)
+- Local AI runtime:
+  - Ollama for LLM responses (optional but supported)
+  - faster-whisper for CPU transcription fallback
+  - yt-dlp + youtube-transcript-api for YouTube extraction
 
-## Project Structure
+Detailed architecture docs:
+- [docs/architecture.md](docs/architecture.md)
+- [docs/design_doc.md](docs/design_doc.md)
+
+## Repository Layout
 
 - backend/
 - frontend/
@@ -41,88 +43,55 @@ See [docs/architecture.md](docs/architecture.md) for module and data-flow detail
 - logs/
 - tests/
 - docs/
-- README.md
 
-## Local-first Baseline (Zero API keys)
+## Baseline Mode (No API Keys)
 
-### Works without any API keys
+Works without paid APIs by default:
 
-- Full backend and frontend execution
-- Ingestion of text/PDF/zip pipelines
-- Chunking, topic extraction, recommendations
-- Quiz generation/evaluation fallback logic
-- Chat fallback logic grounded in retrieved chunks
-- Optional local LLM usage via Ollama (still no keys)
-- CPU-only baseline install (no GPU packages installed from default requirements)
-- If extraction is partial, warnings are shown in the upload panel and not injected into summary/topics.
+- File and URL ingestion
+- Summaries, topics, recommendations
+- Quiz generation and evaluation
+- RAG chat with local retrieval
 
-### Optional local integrations (no paid keys, but system dependencies needed)
+Optional local tools (no paid keys) improve depth:
 
-- OCR for images
-  - Requires Tesseract installed on system
-  - Python package: pytesseract
-- Audio/video transcription
-  - Uses local ffmpeg binary (system ffmpeg or `imageio-ffmpeg` package)
-  - Python package: faster-whisper
-  - YouTube link extraction packages: youtube-transcript-api + yt-dlp
-- Richer LLM responses
-  - Requires Ollama running locally with pulled models
-
-### Optional external APIs
-
-No external paid API integrations are required or enabled by default.
-If you add one later, keep it behind environment flags in `.env` and preserve baseline local mode.
+- Ollama (better summary/chat/quiz language quality)
+- Tesseract + pytesseract (image OCR)
+- ffmpeg (video/audio processing)
 
 ## Prerequisites
 
-- Python 3.11+ (tested with local venv)
+- Python 3.11+
 - Node.js 18+
 - npm
 
-Optional but recommended:
+Recommended local tools:
+
 - Ollama
-- Tesseract OCR
 - ffmpeg
+- Tesseract OCR
 
 ## Setup
 
-### 1. Clone and configure env
-
-Copy environment template:
+1. Create env file:
 
 ```powershell
 Copy-Item .env.example .env
 ```
 
-### 2. Backend setup (use existing venv)
-
-If your existing environment is in `venv`:
-
-```powershell
-venv\Scripts\Activate.ps1
-```
-
-If your existing environment is in `.venv`:
+2. Activate virtual environment:
 
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-Install dependencies:
+3. Install backend dependencies:
 
 ```powershell
 pip install -r backend/requirements.txt
 ```
 
-Install optional local enrichments (OCR + transcription):
-
-```powershell
-pip install -r backend/requirements-optional.txt
-```
-
-Note: optional transcription dependencies are not installed in baseline mode and may include large ML packages. Keep them disabled for strict CPU-only lightweight setups.
-
-### 3. Frontend setup
+4. Install frontend dependencies:
 
 ```powershell
 cd frontend
@@ -132,33 +101,31 @@ cd ..
 
 ## Run
 
-### Start backend
+Start backend:
 
 ```powershell
 cd backend
 c:/Users/Rahul/Desktop/des_lab_langchain/.venv/Scripts/python.exe -m flask --app app.main run --host 0.0.0.0 --port 8000 --debug
 ```
 
-### Start frontend
+Start frontend:
 
 ```powershell
 cd frontend
 npm run dev
 ```
 
-Frontend: http://localhost:5173
-Backend API base: http://localhost:8000/api
+- Frontend: http://localhost:5173
+- Backend API: http://localhost:8000/api
 
-## Ollama local model setup
-
-Install and run Ollama, then pull models:
+## Optional Ollama Setup
 
 ```powershell
 ollama pull llama3.1:8b
 ollama pull nomic-embed-text
 ```
 
-Ensure `.env` has:
+Then set in .env:
 
 ```env
 USE_OLLAMA=true
@@ -169,35 +136,29 @@ OLLAMA_EMBEDDING_MODEL=nomic-embed-text
 
 ## API Endpoints
 
-- `POST /api/ingest`
-  - multipart file upload (`files`) + optional `session_id`
-- `POST /api/ingest-url`
-  - JSON body: `url` + optional `session_id`
-- `GET /api/sessions/{session_id}/overview`
-- `POST /api/quiz/generate`
-- `POST /api/quiz/evaluate`
-- `POST /api/chat`
-- `GET /api/health`
+- POST /api/ingest
+- POST /api/ingest-url
+- GET /api/sessions/{session_id}/overview
+- POST /api/quiz/generate
+- POST /api/quiz/evaluate
+- POST /api/chat
+- GET /api/health
 
 ## Testing
-
-Run backend tests:
 
 ```powershell
 cd backend
 pytest -q
 ```
 
-Manual end-to-end checklist: [tests/README.md](tests/README.md)
+Manual checklist: [tests/README.md](tests/README.md)
 
-## Example Usage Flow
+## Submission Notes
 
-1. Upload lecture notes (PDF) and screenshots (images).
-2. Review generated summary, key topics, and resources.
-3. Generate 5-question quiz.
-4. Submit answers and inspect reasoning-based score.
-5. Ask targeted follow-up questions in chat.
+- Product is fully local-first and CPU-compatible.
+- Supports user-selected content type plus source link ingestion.
+- Handles content extraction, summarization, topic understanding, recommendations, quiz/evaluation, and chatbot in one unified system.
 
-## Development Log
+## Logs
 
-See [logs/dev_log.md](logs/dev_log.md) for build decisions, errors, and fixes.
+Development log: [logs/dev_log.md](logs/dev_log.md)
