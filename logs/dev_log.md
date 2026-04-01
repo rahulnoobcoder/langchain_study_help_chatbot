@@ -54,6 +54,42 @@
 - Frontend production build succeeded via Vite.
 - Workspace diagnostics show no current code errors.
 
+### Follow-up iteration - video ingestion and UI refinement
+- Implemented resilient video extraction flow:
+  - Added ffmpeg binary auto-discovery (`ffmpeg` on PATH or `imageio-ffmpeg`).
+  - Added subtitle-stream extraction fallback for videos before audio transcription.
+  - Added structured extraction warnings instead of injecting failure text into summary/topic pipeline.
+- Added regression test to verify video upload warnings are returned and overview summary stays clean when no text is extracted.
+- Improved uploader UX slightly:
+  - Added latest ingestion stats (files/chunks).
+  - Added warning panel for per-file extraction issues.
+  - Added subtle panel hover polish without changing the overall design language.
+
+### Follow-up iteration - URL ingestion completion
+- Implemented URL ingestion end-to-end:
+  - Backend endpoint: `POST /api/ingest-url`.
+  - Frontend uploader now supports URL input and ingestion.
+- Added URL extraction handlers:
+  - HTML/article text extraction.
+  - PDF URL text extraction.
+  - YouTube caption ingestion path (when transcript package and captions are available).
+- Added backend tests for URL endpoint and integration.
+- Validation after changes:
+  - Backend tests: `8 passed`.
+  - Frontend production build: successful.
+
+### Follow-up iteration - robust YouTube video link support
+- Added baseline dependencies for source-link video ingestion:
+  - `youtube-transcript-api`
+  - `yt-dlp`
+  - `faster-whisper` (CPU fallback transcription)
+- Implemented layered YouTube extraction path:
+  1. transcript API
+  2. subtitle tracks via yt-dlp metadata
+  3. audio download + CPU transcription fallback
+- Added source-link content type selector in UI (`Auto`, `Video`, `Audio`, `PDF`, `Image`, `ZIP`, `Text/Webpage`).
+- Verified on provided YouTube URL: URL ingestion now indexes chunks successfully.
+
 ### Improvement notes
 - Baseline mode works without paid API keys.
 - Optional capabilities are clearly documented and toggled by environment/system dependencies.

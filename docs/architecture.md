@@ -35,4 +35,4 @@
 - No paid API keys required in baseline mode.
 - Uses Ollama locally for LLM and embeddings when available.
 - Falls back to deterministic local logic when LLM is unavailable.
-- OCR/transcription modules are enabled when local dependencies are installed (Tesseract, ffmpeg, Whisper).
+- OCR/transcription modules are enabled when local dependencies are installed (Tesseract, ffmpeg, faster-whisper).

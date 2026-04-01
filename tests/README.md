@@ -16,5 +16,5 @@
 ## Optional runtime validation
 
 - Install Tesseract + pytesseract for OCR checks.
-- Install ffmpeg + whisper for audio/video transcription checks.
+- Install ffmpeg + faster-whisper for audio/video transcription checks.
 - Ensure Ollama with llama3.1 and nomic-embed-text models for full local LLM experience.

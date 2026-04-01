@@ -22,6 +22,15 @@ export async function ingestFiles(files, sessionId) {
   return parseJson(response);
 }
 
+export async function ingestUrl(url, sessionId, contentType = "auto") {
+  const response = await fetch(`${API_BASE}/ingest-url`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ url, session_id: sessionId, content_type: contentType }),
+  });
+  return parseJson(response);
+}
+
 export async function fetchOverview(sessionId) {
   const response = await fetch(`${API_BASE}/sessions/${sessionId}/overview`);
   return parseJson(response);

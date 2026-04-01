@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import { askChat, evaluateQuiz, fetchOverview, generateQuiz, ingestFiles } from "./api";
+import { askChat, evaluateQuiz, fetchOverview, generateQuiz, ingestFiles, ingestUrl } from "./api";
 import ChatPanel from "./components/ChatPanel";
 import FileUploader from "./components/FileUploader";
 import OverviewPanel from "./components/OverviewPanel";
@@ -10,6 +10,7 @@ export default function App() {
   const [sessionId, setSessionId] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [lastIngest, setLastIngest] = useState(null);
   const [overview, setOverview] = useState(null);
   const [quiz, setQuiz] = useState([]);
   const [evaluation, setEvaluation] = useState(null);
@@ -37,6 +38,17 @@ export default function App() {
   async function handleUpload(files) {
     await withLoading(async () => {
       const result = await ingestFiles(files, sessionId || undefined);
+      setLastIngest(result);
+      const resolvedSession = attachSession(result.session_id);
+      const insight = await fetchOverview(resolvedSession);
+      setOverview(insight);
+    });
+  }
+
+  async function handleUploadUrl(url, contentType) {
+    await withLoading(async () => {
+      const result = await ingestUrl(url, sessionId || undefined, contentType || "auto");
+      setLastIngest(result);
       const resolvedSession = attachSession(result.session_id);
       const insight = await fetchOverview(resolvedSession);
       setOverview(insight);
@@ -107,7 +119,13 @@ export default function App() {
       {error ? <div className="error-banner">{error}</div> : null}
 
       <main className="layout-grid">
-        <FileUploader onUpload={handleUpload} loading={loading} sessionId={sessionId} />
+        <FileUploader
+          onUpload={handleUpload}
+          onUploadUrl={handleUploadUrl}
+          loading={loading}
+          sessionId={sessionId}
+          lastIngest={lastIngest}
+        />
         <OverviewPanel overview={overview} onRefresh={handleRefreshOverview} loading={loading} />
         <QuizPanel
           sessionId={sessionId}

@@ -9,8 +9,9 @@ Backend runtime uses Flask (adapted from the preferred FastAPI stack) to ensure 
 - Multi-format ingestion
   - PDF, TXT, Markdown
   - Images with OCR (Tesseract)
-  - Audio transcription (Whisper)
-  - Video transcription via audio extraction (ffmpeg + Whisper)
+  - Audio transcription (CPU local, faster-whisper fallback)
+  - Video extraction with subtitle-stream fallback, then audio transcription (ffmpeg + faster-whisper)
+  - URL ingestion (article pages, PDF URLs, YouTube with captions)
   - ZIP archive recursive ingestion
 - Processing pipeline
   - Text normalization and chunking
@@ -53,6 +54,7 @@ See [docs/architecture.md](docs/architecture.md) for module and data-flow detail
 - Chat fallback logic grounded in retrieved chunks
 - Optional local LLM usage via Ollama (still no keys)
 - CPU-only baseline install (no GPU packages installed from default requirements)
+- If extraction is partial, warnings are shown in the upload panel and not injected into summary/topics.
 
 ### Optional local integrations (no paid keys, but system dependencies needed)
 
@@ -60,8 +62,9 @@ See [docs/architecture.md](docs/architecture.md) for module and data-flow detail
   - Requires Tesseract installed on system
   - Python package: pytesseract
 - Audio/video transcription
-  - Requires ffmpeg on PATH
-  - Python package: openai-whisper
+  - Uses local ffmpeg binary (system ffmpeg or `imageio-ffmpeg` package)
+  - Python package: faster-whisper
+  - YouTube link extraction packages: youtube-transcript-api + yt-dlp
 - Richer LLM responses
   - Requires Ollama running locally with pulled models
 
@@ -168,6 +171,8 @@ OLLAMA_EMBEDDING_MODEL=nomic-embed-text
 
 - `POST /api/ingest`
   - multipart file upload (`files`) + optional `session_id`
+- `POST /api/ingest-url`
+  - JSON body: `url` + optional `session_id`
 - `GET /api/sessions/{session_id}/overview`
 - `POST /api/quiz/generate`
 - `POST /api/quiz/evaluate`

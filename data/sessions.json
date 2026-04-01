@@ -338,5 +338,1000 @@
       }
     ],
     "quiz": []
+  },
+  "6777994e-c85d-4ee5-93f4-982f13c4b812": {
+    "created_at": "2026-04-01T10:15:30.674591+00:00",
+    "documents": [
+      {
+        "name": "20241017125458.mp4",
+        "content_type": "video",
+        "status": "processed",
+        "chars": 73,
+        "chunks": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "20241017125458.mp4",
+        "text": "Video transcription unavailable. Ensure ffmpeg and whisper are installed.",
+        "content_type": "video"
+      }
+    ],
+    "quiz": []
+  },
+  "b35aac2f-2544-4eba-a21f-948f9e0020d8": {
+    "created_at": "2026-04-01T10:20:49.000847+00:00",
+    "documents": [
+      {
+        "name": "notes.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 72,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "notes.txt",
+        "text": "Neural networks use layered transformations for representation learning.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": []
+  },
+  "c3756619-c170-418f-92c7-a5d5637e9ca6": {
+    "created_at": "2026-04-01T10:20:51.245512+00:00",
+    "documents": [
+      {
+        "name": "study.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 76,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "study.txt",
+        "text": "Sorting algorithms include quicksort and mergesort with different tradeoffs.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": [
+      {
+        "question_id": "q1",
+        "question": "What is the main idea in: 'Sorting algorithms include quicksort and mergesort with different tradeoffs'?",
+        "expected_answer": "Sorting algorithms include quicksort and mergesort with different tradeoffs"
+      }
+    ]
+  },
+  "0d82a213-b53d-4d4e-84a8-ffe239829fcb": {
+    "created_at": "2026-04-01T10:21:21.057364+00:00",
+    "documents": [
+      {
+        "name": "notes.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 72,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "notes.txt",
+        "text": "Neural networks use layered transformations for representation learning.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": []
+  },
+  "53196851-5eff-4cca-b8bd-d1499a537a15": {
+    "created_at": "2026-04-01T10:21:23.311324+00:00",
+    "documents": [
+      {
+        "name": "study.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 76,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "study.txt",
+        "text": "Sorting algorithms include quicksort and mergesort with different tradeoffs.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": [
+      {
+        "question_id": "q1",
+        "question": "What is the main idea in: 'Sorting algorithms include quicksort and mergesort with different tradeoffs'?",
+        "expected_answer": "Sorting algorithms include quicksort and mergesort with different tradeoffs"
+      }
+    ]
+  },
+  "5d7761ff-1aa3-41f1-981a-82c1ad8d9b1c": {
+    "created_at": "2026-04-01T10:21:27.826384+00:00",
+    "documents": [
+      {
+        "name": "lecture.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Video transcription unavailable. If your video has subtitles, keep them embedded; otherwise install openai-whisper."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "72991fb3-f490-4ae4-8df3-42346d2b53c8": {
+    "created_at": "2026-04-01T10:22:49.972572+00:00",
+    "documents": [
+      {
+        "name": "20241017125458.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Audio transcription unavailable. Install openai-whisper for local speech-to-text."
+      },
+      {
+        "name": "Deep Learning (CS60010) Assignment 2.pdf",
+        "content_type": "pdf",
+        "status": "processed",
+        "chars": 24126,
+        "chunks": 26,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "Deep Learning (CS60010) Spring Semester 2026 Assignment 2: Open Architecture Design Challenge on ARC-AGI Date: April 27, 2026 ___________________________________________________________ Important Instructions: 1. Programming Language / Environment ● This assignment is to be completed within a Colab notebook. ● You can use Python and a Deep Learning framework (PyTorch) compatible with the Colab T4 environment. ● Code must be readable, well-commented, and use docstrings for non-obvious design choices. 2. Hard Constraints & Parameter Budget ● The total parameter count for your model (including backbone weights, embeddings, and output heads) must not exceed 50 Million (≤ 50M) . ● You must train your model from scratch, starting with randomly initialized weights. ● Only the ARC-1 training data (400 tasks) may be used for development, training, and validation. No synthetic data, other datasets",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-1",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "weights. ● Only the ARC-1 training data (400 tasks) may be used for development, training, and validation. No synthetic data, other datasets, or pretrained models are allowed. 3. Input / Output / Evaluation ● The model must be able to process the ARC-AGI grid data format (JSON files). ● A task is only considered solved if the predicted output grid exactly matches the target (exact-match accuracy). ● A final evaluation must be run on the 400 evaluation tasks. ● This is a team assignment (5 members in a team). There will be one submission per team, and in case of multiple submissions the latest submission will be taken into consideration. 4. Submission ● You must submit a single Jupyter Notebook (run end-to-end in a fresh runtime). The naming convention should be DL_Assignment_<team_name>. ipynb . ● The notebook must include a cell that prints the total parameter count. ● The final submiss",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-2",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "n should be DL_Assignment_<team_name>. ipynb . ● The notebook must include a cell that prints the total parameter count. ● The final submission must be a single ZIP file named DL_Assignment_<team_name>.zip . This zip file must contain three files: the Jupyter notebook of the best model (including ablation sections), the structured Design Document Report DL_Assignment_<team_name>_report.pdf , and a README.md file which explains how to run the proper cells. ● Plagiarism in any form is strictly prohibited and will result in 0 marks for both the source and target assignments. ___________________________________________________________ 1. What is ARC-AGI 1? Dataset: https://github.com/fchollet/ARC-AGI/tree/master ARC-AGI 1 (Abstraction and Reasoning Corpus) is a benchmark of 800 visual reasoning puzzles designed to test a system's ability to learn new rules from minimal examples. Each puzzle ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-3",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "s) is a benchmark of 800 visual reasoning puzzles designed to test a system's ability to learn new rules from minimal examples. Each puzzle presents small grids of coloured cells, integers 0 through 9 on a grid up to 30 × 30 and asks your model to identify an underlying rule from 2 to 4 demonstration pairs, then apply that rule to a new test input. Every puzzle uses a different rule, and no rules are written down anywhere. The model must discover the rule purely from the examples. There is no text, no natural language, no shared vocabulary of rules. This is a pure inductive reasoning task. 1.1 A concrete example The following shows a real ARC-AGI task. Two demonstration pairs are shown. Your job is to figure out the transformation rule and apply it to the test input. Pair Input grid Output grid Demo 1 1 0 0 1 0 0 1 0 0 1 1 1 1 0 0 1 0 0 Demo 2 0 0 2 0 0 2 0 0 2 2 2 2 0 0 2 0 0 2 Test inp",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-4",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "o the test input. Pair Input grid Output grid Demo 1 1 0 0 1 0 0 1 0 0 1 1 1 1 0 0 1 0 0 Demo 2 0 0 2 0 0 2 0 0 2 2 2 2 0 0 2 0 0 2 Test input 0 3 0 0 3 0 0 3 0 ??? (your model must predict) The rule here is: replicate the column containing the non-zero value across the entire top row. The correct answer for the test input is: 3 3 3 0 3 0 0 3 0 The rule is never written anywhere. It must be inferred from the two demonstrations alone. 1.2 The data format Each task is a JSON file containing: • A \"train\" field: a list of 2–4 input-output grid pairs (the demonstrations) • A \"test\" field: one or more input grids whose outputs you must predict Grids are stored as lists of lists, where each integer represents a colour (0 = black, 1–9 = specific colours). The smallest grid is 1×1; the largest is 30×30. Grid dimensions are not fixed, they can vary from task to task and even between input and outp",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-5",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "e smallest grid is 1×1; the largest is 30×30. Grid dimensions are not fixed, they can vary from task to task and even between input and output within the same task. 1.3 Evaluation A task is counted as solved only if your predicted output grid exactly matches the target — every cell, every dimension. You receive 2 attempts per task. Your final score is the fraction of the 400 evaluation tasks solved by at least one of your two attempts. There is no partial credit for nearly-correct grids. • data/training/ — 400 tasks. Use these for all training and validation. • data/evaluation/ — 400 tasks. Use these only for final evaluation. Do not look at the outputs. Do not use these tasks for training or hyperparameter selection. IMPORTANT: The evaluation task JSON files contain the test output grids in the file. ● Do not load or inspect them during development. Load only the inputs. ● If you accide",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-6",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "SON files contain the test output grids in the file. ● Do not load or inspect them during development. Load only the inputs. ● If you accidentally train on evaluation labels, you will score 100% and learn nothing. ● The correct procedure: develop on training/, run your final model on evaluation/ inputs once, submit. 2. Your Task Design, implement, train, and evaluate a model of your own invention that attempts to solve ARC-AGI 1 tasks. You are not given a prescribed architecture. You are not given a prescribed loss function. You are not given a prescribed training procedure. Your job is to make deliberate design decisions across the axes described in Section 3, justify them, implement them carefully, measure their effect, and report your results honestly. 2.1 Hard constraints Constraint Detail ≤ 50M total parameters Count everything: backbone weights, all embedding tables, output heads. ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-7",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "stly. 2.1 Hard constraints Constraint Detail ≤ 50M total parameters Count everything: backbone weights, all embedding tables, output heads. Use a parameter counting utility and include the count in your notebook. ARC-1 training data only No synthetic data generation. No data from other datasets. No pretrained language models or vision models of any kind. You may augment the 400 training tasks as described in Section 3. Train from scratch No pretrained weights. All weights must be randomly initialised and trained only on your ARC-1 training data. Evaluate on the public eval set Report exact-match accuracy on data/evaluation/ with 2 attempts per task. Include a screenshot from the official evaluation. 2.2 What you are free to change • Architecture: transformer, CNN, hybrid, recurrent, recursive, or anything else • How you represent grids: flattened tokens, 2D tensors, coordinate pairs, one",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-8",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "nsformer, CNN, hybrid, recurrent, recursive, or anything else • How you represent grids: flattened tokens, 2D tensors, coordinate pairs, one-hot cells • Positional encoding: 1D, 2D, 3D, learned, RoPE, sinusoidal • How you handle multiple demonstration pairs: concatenation, cross-attention, per-task embeddings, recurrence • Loss function: token cross-entropy, cell-parallel prediction, latent-space losses, deep supervision, contrastive losses • Training strategy: augmentation policy, test-time adaptation, curriculum, batch size, learning rate schedule, optimiser • Inference strategy: greedy decoding, sampling, beam search, iterative refinement 3. The Design Space This section is not a checklist of things to implement. It is a map of the decisions you will need to make. Read it carefully, pick the dimensions you think matter most, and go deep on those rather than trying to explore all of th",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-9",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "ill need to make. Read it carefully, pick the dimensions you think matter most, and go deep on those rather than trying to explore all of them. 3.1 How to represent a grid A grid is a 2D array of integers 0–9. Your model cannot consume this directly — you must decide what it becomes. This is the most foundational decision you will make, and it directly affects what spatial reasoning is even possible. Dimension Options to explore Key tradeoff Flat token sequence Flatten row by row into 1D. Each integer becomes a discrete token. Simple to implement. Loses explicit spatial structure. A 30×30 grid = 900 tokens, very expensive. Cell tokens with 2D position Each cell is a token; its (row, col) is encoded separately via positional encoding. Preserves spatial structure. Expensive for large grids but natural for attention. One-hot colour vector per cell Each cell becomes a 10-dim vector before an",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-10",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "l structure. Expensive for large grids but natural for attention. One-hot colour vector per cell Each cell becomes a 10-dim vector before any learned transformation. Avoids treating colours as ordered integers. Adds a small parameter cost per layer. Grid as 2D image tensor Treat the grid as shape (H, W) and use CNN layers. Strong spatial inductive bias. Output must also be a 2D grid, which needs a separate decoder design. Run-length encoding Compress consecutive same-value cells: '3 3 3 1' -> '3x3 1x1'. Dramatically reduces sequence length. Loses exact position info within runs. 3.2 Positional encoding This is one of the most consequential choices.. The reason: ARC rules are fundamentally spatial, they depend on which row a cell is in, which column, and which demonstration pair it belongs to. Dimensions you can encode: • Row index within a grid • Column index within a grid • Which demons",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-11",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "and which demonstration pair it belongs to. Dimensions you can encode: • Row index within a grid • Column index within a grid • Which demonstration pair (1st, 2nd, 3rd, or test) • Whether the token is in an input or output grid Encoding strategies: • Learned absolute embeddings: simple, flexible, but require seeing all positions during training • RoPE (rotary positional embeddings): can be extended to 2D or 3D, encodes relative distances naturally • Sinusoidal: no parameters, but less expressive Hint: 3D RoPE where each token has a (row, col, pair_index) position. 3.3 Handling multiple demonstration pairs Each task provides 2–4 (input, output) pairs as context, plus a test input. The model must jointly condition on all of them to infer the rule. The central challenge: the number of pairs varies per task, and there is no fixed ordering to the pairs (pair 1 is not semantically different fr",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-12",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "central challenge: the number of pairs varies per task, and there is no fixed ordering to the pairs (pair 1 is not semantically different from pair 2). Options: • Concatenate all pairs into one sequence: straightforward, but a 3-pair task with 10×10 grids can exceed 600 tokens easily. • Encode pairs independently and aggregate: encode each (input, output) pair with a shared encoder, then pool the resulting embeddings. Naturally handles variable-length pair sets. • Per-task learnable embedding: give each training task a dedicated additive embedding. The model can learn task-specific features without storing them in the backbone weights. At evaluation time, either zero-initialise or retrieve a similar training task's embedding. • Cross-attention between context and test input: encode the test input separately and use cross-attention to condition it on the demonstration pairs. • Recurrent a",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-13",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "n context and test input: encode the test input separately and use cross-attention to condition it on the demonstration pairs. • Recurrent accumulation: process pairs one at a time, updating a hidden state. Natural fit for variable numbers of pairs. 3.4 Architecture choices You are not required to use a transformer. Here are architectures that have been used or are worth exploring on ARC: Transformer (decoder-only) The standard autoregressive setup: flatten all context pairs and the test input into one sequence, train to predict output tokens causally. Simple baseline. Works surprisingly well with good positional encodings. Main limitation: autoregressive decoding of a 30×30 grid is 900 sequential steps. Transformer (encoder-decoder) Encode all demonstration pairs with a bidirectional encoder. Decode the output grid token by token conditioned on the encoder output. More parameters for th",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-14",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "stration pairs with a bidirectional encoder. Decode the output grid token by token conditioned on the encoder output. More parameters for the same backbone depth, but the encoder can look at the full context non-causally. CNN-based Treat each grid as a (H, W) image. A CNN processes each grid independently, producing spatial feature maps. The challenge is how to condition the test-input features on the demonstration-pair features. Options: concatenate feature maps, use FiLM conditioning, or use convolutional cross-attention. Hybrid CNN + transformer Use a CNN to extract local spatial features from each grid, then a small transformer to perform relational reasoning across cells and across pairs. The CNN handles local pattern extraction; the transformer handles global rule inference. Recursive / iterative refinement Start with an initial guess for the output grid (e.g. all zeros), then iter",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-15",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": " handles global rule inference. Recursive / iterative refinement Start with an initial guess for the output grid (e.g. all zeros), then iteratively improve it by running the same network multiple times. Each pass takes the current guess plus the context as input and produces a refined guess. Key insight: this allows allocating more compute to hard tasks at inference time without changing the model size. If you choose this approach, two implementation details matter: • Deep supervision: compute loss at every refinement step, not just the final one. Recent analysis found this is the primary driver of performance gains, not the recursive structure itself. • Latent state vs output state: maintain a separate latent variable z (reasoning state) and a separate y (current answer). The network updates both. This prevents z from spending capacity on tracking the answer format. 3.5 Loss functions T",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-16",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "ate y (current answer). The network updates both. This prevents z from spending capacity on tracking the answer format. 3.5 Loss functions The most common choice is token-level cross-entropy on output grid cells. But there are alternatives worth considering, and you may combine multiple losses: Loss function How it works When to consider it Token cross-entropy(standard) Predict each output cell token autoregressively. CE loss at each step. Always a reasonable baseline. Well understood. Parallel cell prediction Predict all output cells simultaneously in one forward pass. No autoregressive dependency. Faster training and inference. Loses inter-cell dependencies. Deep supervision Compute CE loss at every step T of a recursive/iterative model, sum them. Essential if you use any form of iterative refinement. Significantly improves convergence. Representation-space loss Train a decoder to prod",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-17",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "Essential if you use any form of iterative refinement. Significantly improves convergence. Representation-space loss Train a decoder to produce grid cells from a latent; minimise distance in latent space rather than token space. Encourages compact intermediate representations. Higher implementation complexity. Contrastive loss Push representations of correct outputs close; push incorrect outputs away. May help the model learn to discriminate valid from invalid completions. 3.6 Training strategy You have 400 tasks. That is an extremely small dataset for any deep learning problem. Consider: Data augmentation Applying geometric transforms (flips, rotations) and colour permutations multiplies the effective training set size. A single task can become 8 variants under the dihedral group of the square, and many more under colour permutation. Note: augmentation is not always safe. Colour permuta",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-18",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "riants under the dihedral group of the square, and many more under colour permutation. Note: augmentation is not always safe. Colour permutation breaks tasks where the specific colour value is the rule (e.g. 'fill with colour 3 wherever colour 1 appears'). Before applying colour augmentation globally, consider whether to detect and exclude colour-identity tasks, or to apply colour augmentation only when it is semantically valid. Test-time training (TTT) This is legal and commonly used in top-performing approaches. After your model is trained, at evaluation time you briefly fine-tune it on the demonstration pairs of the specific task being tested without access to the test output. The idea: the demonstration pairs contain task-specific information your model did not see during training, and a few gradient steps can adapt the weights to that task. TTT adds significant inference cost (train",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-19",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "r model did not see during training, and a few gradient steps can adapt the weights to that task. TTT adds significant inference cost (training steps per task) but meaningfully improves accuracy. Whether the accuracy gain justifies the compute cost is an engineering decision you should measure and report. Per-task embeddings Give each of your 400 training tasks a dedicated learnable vector that is added to the input representation. During training, these vectors learn to encode task-specific structure. This is a form of meta-learning. The backbone learns to use the per-task hint, and the hints encode information the backbone cannot express generically. At evaluation time for held-out tasks, the per-task embedding must be initialised somehow: use zeros, random, or retrieve the embedding from the most similar training task by some heuristic (grid statistics, colour count, size). Optimiser ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-20",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "s, random, or retrieve the embedding from the most similar training task by some heuristic (grid statistics, colour count, size). Optimiser and learning rate Standard AdamW works. If you have time to experiment: recent small-model ARC work found NorMuon (a normalised variant of the Muon optimiser) converges faster and more stably than AdamW on small datasets. If you use AdamW, a WSD schedule (warmup then linear decay) tends to outperform pure cosine. 4. Compute Guidance The T4 GPU on free Colab provides approximately 15 GB VRAM and runs for about 4 hours per session before disconnecting. You must design your workflow around this constraint. 4.1 Rough training time estimates Model size Context length Approx. training time on T4 ~5M active params ≤ 512 tokens 30–60 min for 400 tasks × 20 augments ~15M active params ≤ 512 tokens 1.5–3 hours ~30M active params ≤ 512 tokens 3–5 hours (2 sessi",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-21",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": " tokens 30–60 min for 400 tasks × 20 augments ~15M active params ≤ 512 tokens 1.5–3 hours ~30M active params ≤ 512 tokens 3–5 hours (2 sessions) ~50M active params ≤ 512 tokens 5–8 hours (3 sessions) These are rough estimates, actual times depend heavily on your architecture, batch size, and how many augmented examples you generate. Budget conservatively. Always save checkpoints at the end of each session. 4.2 Practical workflow 1. Start with a small version of your model (~5M params) to validate that training works and losses are decreasing. Fix any bugs before scaling up. 2. Implement checkpoint saving and loading on Day 1. Use Google Drive mounting to persist checkpoints across sessions. 3. Run ablations in parallel with multiple accounts. Each ablation is a 1–2 hour run on its own account. 4. Keep sequence length ≤ 512 tokens per training example to stay within memory. If your serial",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-22",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "lation is a 1–2 hour run on its own account. 4. Keep sequence length ≤ 512 tokens per training example to stay within memory. If your serialisation produces longer sequences, use run-length encoding or a coarser representation. 5. Save your best checkpoint as checkpoint_best.pt and your final checkpoint as checkpoint_final.pt. Use the best checkpoint for evaluation. 4.3 Memory tips • Use BF16 (brain float 16) training via torch.autocast. This roughly halves memory compared to FP32 at minimal accuracy cost. • Use gradient checkpointing if your model is deep and you are hitting OOM errors (torch.utils.checkpoint.checkpoint_sequential). • Use packed variable-length sequences rather than padded batches — this avoids wasting compute on padding tokens and significantly reduces memory. • If running out of VRAM, reduce batch size and increase gradient accumulation steps to keep effective batch s",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-23",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "significantly reduces memory. • If running out of VRAM, reduce batch size and increase gradient accumulation steps to keep effective batch size constant. 5. What You Must Submit 5.1 Colab notebook One notebook containing all your code: data loading, model definition, training loop, evaluation, and results. Requirements: • Must run end-to-end in a fresh runtime • Include a cell that prints the total parameter count using the utility above. • Include cells showing your validation accuracy on a held-out subset of training tasks at different training stages. • Include the final evaluation loop that generates predictions for the 400 evaluation tasks. • Code must be readable. Use comments and docstrings for non-obvious design choices. A model definition that is a wall of uncommented code will receive partial marks. 5.2 Design document A report structured exactly as follows. Section Content Len",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-24",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "at is a wall of uncommented code will receive partial marks. 5.2 Design document A report structured exactly as follows. Section Content Length Section 1: Your approach Describe your architecture, representation, positional encoding, loss function, and training procedure. For each major design choice, write one sentence justifying why you made it. End with a parameter count breakdown showing how the 50M budget is spent across backbone, embeddings, and heads. ~1.5 pages Section 2: Ablations Pick 3 design choices that you believe matter most. Train a version of your model with each choice replaced by a simpler baseline (e.g. 2D RoPE instead of 3D RoPE; no per-task embeddings; token CE instead of deep supervision). Present as a table: choice, your version, baseline version, accuracy difference. One sentence per row interpreting why the difference exists. ~1.5 pages Section 3: Results Your e",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-25",
+        "source": "Deep Learning (CS60010) Assignment 2.pdf",
+        "text": "on, baseline version, accuracy difference. One sentence per row interpreting why the difference exists. ~1.5 pages Section 3: Results Your exact-match accuracy on the 400 evaluation tasks, with 2 attempts. Include the evaluation screenshot. One paragraph interpreting the result: which task categories did your model solve, which did it fail on, and why? ~0.5 pages Section 4: What did not work One paragraph describing something you tried and expected to work but did not. State your hypothesis about why it failed. This is assessed on honesty and reasoning, not on whether you eventually fixed it. ~1 pages References: 1. https://arxiv.org/abs/2510.04871 2. https://arxiv.org/html/2512.06104 3. https://arxiv.org/html/2506.21734v1 4. https://mvakde.github.io/blog/why-all-ARC-solvers-fail-today/ 5. https://mvakde.github.io/blog/44-on-arc-1/",
+        "content_type": "pdf"
+      }
+    ],
+    "quiz": [
+      {
+        "question_id": "q1",
+        "question": "What is the main idea in: 'Deep Learning (CS60010) Spring Semester 2026 Assignment 2: Open Architecture Design Challenge on ARC-AGI Date: April 27, 2026 ___________________________________________________________ Important Instructions: 1'?",
+        "expected_answer": "Deep Learning (CS60010) Spring Semester 2026 Assignment 2: Open Architecture Design Challenge on ARC-AGI Date: April 27, 2026 ___________________________________________________________ Important Instructions: 1"
+      },
+      {
+        "question_id": "q2",
+        "question": "What is the main idea in: 'weights'?",
+        "expected_answer": "weights"
+      },
+      {
+        "question_id": "q3",
+        "question": "What is the main idea in: 'n should be DL_Assignment_<team_name>'?",
+        "expected_answer": "n should be DL_Assignment_<team_name>"
+      },
+      {
+        "question_id": "q4",
+        "question": "What is the main idea in: 's) is a benchmark of 800 visual reasoning puzzles designed to test a system's ability to learn new rules from minimal examples'?",
+        "expected_answer": "s) is a benchmark of 800 visual reasoning puzzles designed to test a system's ability to learn new rules from minimal examples"
+      },
+      {
+        "question_id": "q5",
+        "question": "What is the main idea in: 'o the test input'?",
+        "expected_answer": "o the test input"
+      }
+    ]
+  },
+  "541d1cca-f34a-44f3-9298-7fad7555540a": {
+    "created_at": "2026-04-01T10:27:05.432314+00:00",
+    "documents": [
+      {
+        "name": "notes.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 72,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "notes.txt",
+        "text": "Neural networks use layered transformations for representation learning.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": []
+  },
+  "26c9c488-c2d4-4fc0-9dcf-7843b1f7d395": {
+    "created_at": "2026-04-01T10:27:07.892331+00:00",
+    "documents": [
+      {
+        "name": "study.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 76,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "study.txt",
+        "text": "Sorting algorithms include quicksort and mergesort with different tradeoffs.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": [
+      {
+        "question_id": "q1",
+        "question": "What is the main idea in: 'Sorting algorithms include quicksort and mergesort with different tradeoffs'?",
+        "expected_answer": "Sorting algorithms include quicksort and mergesort with different tradeoffs"
+      }
+    ]
+  },
+  "9b96b540-02e3-4208-933b-cf1b26f097e4": {
+    "created_at": "2026-04-01T10:27:12.648250+00:00",
+    "documents": [
+      {
+        "name": "lecture.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Video transcription unavailable. If your video has subtitles, keep them embedded; otherwise install openai-whisper."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "07ba7e2a-2361-4003-9a0e-ce0b94c1e6cb": {
+    "created_at": "2026-04-01T10:27:12.807425+00:00",
+    "documents": [
+      {
+        "name": "https://example.com/article",
+        "content_type": "url_html",
+        "status": "processed",
+        "chars": 64,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "url-1-0",
+        "source": "https://example.com/article",
+        "text": "Probability theory explains random variables and expected value.",
+        "content_type": "url_html"
+      }
+    ],
+    "quiz": []
+  },
+  "d54b531a-db69-4c47-9e11-24d794444a85": {
+    "created_at": "2026-04-01T10:28:14.920952+00:00",
+    "documents": [
+      {
+        "name": "https://youtu.be/GkctlOaclZM?si=dabuRhZvS1IDkKZy",
+        "content_type": "url_video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Install youtube-transcript-api to ingest YouTube URLs with captions."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "f2146ab5-1f25-4a51-af46-f3133a49106b": {
+    "created_at": "2026-04-01T10:35:08.516130+00:00",
+    "documents": [
+      {
+        "name": "notes.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 72,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "notes.txt",
+        "text": "Neural networks use layered transformations for representation learning.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": []
+  },
+  "b10b946b-c4ca-4310-a13f-c91068430bae": {
+    "created_at": "2026-04-01T10:35:10.909500+00:00",
+    "documents": [
+      {
+        "name": "study.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 76,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "study.txt",
+        "text": "Sorting algorithms include quicksort and mergesort with different tradeoffs.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": [
+      {
+        "question_id": "q1",
+        "question": "What is the main idea in: 'Sorting algorithms include quicksort and mergesort with different tradeoffs'?",
+        "expected_answer": "Sorting algorithms include quicksort and mergesort with different tradeoffs"
+      }
+    ]
+  },
+  "e6ab065d-a46c-4bca-9c23-c03c85c9baa3": {
+    "created_at": "2026-04-01T10:35:15.691956+00:00",
+    "documents": [
+      {
+        "name": "lecture.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Video transcription unavailable. If your video has subtitles, keep them embedded; otherwise install openai-whisper."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "6c8a65fd-7f6c-4b62-9589-482839dc0776": {
+    "created_at": "2026-04-01T10:35:16.182769+00:00",
+    "documents": [
+      {
+        "name": "https://example.com/article",
+        "content_type": "url_html",
+        "status": "processed",
+        "chars": 64,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "url-1-0",
+        "source": "https://example.com/article",
+        "text": "Probability theory explains random variables and expected value.",
+        "content_type": "url_html"
+      }
+    ],
+    "quiz": []
+  },
+  "aeaec6a6-23ea-425d-8abf-e917c29186a0": {
+    "created_at": "2026-04-01T10:36:18.188143+00:00",
+    "documents": [
+      {
+        "name": "https://youtu.be/GkctlOaclZM?si=dabuRhZvS1IDkKZy",
+        "content_type": "url_video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Whisper not installed for audio fallback."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "8511f792-af51-4181-8d50-b154f3fa4318": {
+    "created_at": "2026-04-01T10:37:34.027335+00:00",
+    "documents": [
+      {
+        "name": "https://youtu.be/GkctlOaclZM?si=dabuRhZvS1IDkKZy",
+        "content_type": "url_video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Whisper not installed for audio fallback."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "e7c46335-9be7-4618-b5a5-e23431b8c464": {
+    "created_at": "2026-04-01T10:52:54.817275+00:00",
+    "documents": [
+      {
+        "name": "https://youtu.be/GkctlOaclZM?si=dabuRhZvS1IDkKZy",
+        "content_type": "url_video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Whisper not installed for audio fallback."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "a7da5f84-eec0-4578-b3be-b0b2161459dd": {
+    "created_at": "2026-04-01T10:54:11.629237+00:00",
+    "documents": [
+      {
+        "name": "https://youtu.be/GkctlOaclZM?si=dabuRhZvS1IDkKZy",
+        "content_type": "url_video",
+        "status": "processed",
+        "chars": 1829,
+        "chunks": 3,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "url-1-0",
+        "source": "https://youtu.be/GkctlOaclZM?si=dabuRhZvS1IDkKZy",
+        "text": "leading this tournament at this one with six and a half points. The same amount of points is man's constant. Oh wow, Narayana is an Easter card. The youngest player in the world to get a rating, a chance rating, he's just a little over three years old. He's like a three to have a rating of 15, 50. Look at that. Look at that. Seeing that we have in front of us watching all the grades of the world, he's on with its board. This little boy and with it goes into meditation mode. How inspiring is this for a niche? It is very inspiring indeed. Antanya, I have a very funny story to tell you. On one of the days I actually met a niche and I said to him that, hey, do you want a puzzle? It says, yes, of course, I want a puzzle. So I gave him one of those helpmates. From the original position, you say, okay, on move three, move four, you have to get this position and try to figure it up. So he does i",
+        "content_type": "url_video"
+      },
+      {
+        "chunk_id": "url-1-1",
+        "source": "https://youtu.be/GkctlOaclZM?si=dabuRhZvS1IDkKZy",
+        "text": "es. From the original position, you say, okay, on move three, move four, you have to get this position and try to figure it up. So he does it, you know, very easily in like one minute, one and a half minutes and then he says to me, give me a real puzzle. That's too easy for me. You see that a niche wants to shake hands with Prague and with it. We see saga on the screens as well with it. You know, he's smiling. It's all way too cute. Oh, yes, he indeed is and he loves, just at this age he absolutely loves just. I think, he's going to make the ceremonial move. It's good to be a niche and how fitting is that, you know, call Katta the Tata Steel Chas India. It's a celebration of chess. The motivation, the inspiration that these youngsters have and there it is. He can barely reach. Did he do the Queen's pawn opening? He goes for one D4 with it. So no, no, no, I'm not playing that against Prag",
+        "content_type": "url_video"
+      },
+      {
+        "chunk_id": "url-1-2",
+        "source": "https://youtu.be/GkctlOaclZM?si=dabuRhZvS1IDkKZy",
+        "text": "it is. He can barely reach. Did he do the Queen's pawn opening? He goes for one D4 with it. So no, no, no, I'm not playing that against Prague takes it back, but everyone is all smiles right now. There is that is so cute indeed. I love it. I love it. Yeah, we have D4 on the board. Yeah, as a ceremonial move.",
+        "content_type": "url_video"
+      }
+    ],
+    "quiz": []
+  },
+  "530228ed-a211-4c98-be40-8383d5b9ba7b": {
+    "created_at": "2026-04-01T10:56:01.386112+00:00",
+    "documents": [
+      {
+        "name": "notes.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 72,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "notes.txt",
+        "text": "Neural networks use layered transformations for representation learning.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": []
+  },
+  "1313ee54-8bf9-458a-9d7d-48a27f81b387": {
+    "created_at": "2026-04-01T10:56:03.623548+00:00",
+    "documents": [
+      {
+        "name": "study.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 76,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "study.txt",
+        "text": "Sorting algorithms include quicksort and mergesort with different tradeoffs.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": [
+      {
+        "question_id": "q1",
+        "question": "What is the main idea in: 'Sorting algorithms include quicksort and mergesort with different tradeoffs'?",
+        "expected_answer": "Sorting algorithms include quicksort and mergesort with different tradeoffs"
+      }
+    ]
+  },
+  "f9273fc6-4ece-41a8-b88d-f56a7b43e29d": {
+    "created_at": "2026-04-01T10:56:08.090264+00:00",
+    "documents": [
+      {
+        "name": "lecture.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Video transcription unavailable. If your video has subtitles, keep them embedded; otherwise install faster-whisper."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "cd72eca8-5818-4172-a96c-17c471fc7a58": {
+    "created_at": "2026-04-01T10:56:08.219221+00:00",
+    "documents": [
+      {
+        "name": "https://example.com/article",
+        "content_type": "url_html",
+        "status": "processed",
+        "chars": 64,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "url-1-0",
+        "source": "https://example.com/article",
+        "text": "Probability theory explains random variables and expected value.",
+        "content_type": "url_html"
+      }
+    ],
+    "quiz": []
+  },
+  "6dcd2848-9ba4-4dc1-816f-e32162c237d3": {
+    "created_at": "2026-04-01T10:57:48.030039+00:00",
+    "documents": [
+      {
+        "name": "notes.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 72,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "notes.txt",
+        "text": "Neural networks use layered transformations for representation learning.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": []
+  },
+  "567c37bf-c1ec-4278-b608-180fd05d1fe4": {
+    "created_at": "2026-04-01T10:57:50.277397+00:00",
+    "documents": [
+      {
+        "name": "study.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 76,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "study.txt",
+        "text": "Sorting algorithms include quicksort and mergesort with different tradeoffs.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": [
+      {
+        "question_id": "q1",
+        "question": "What is the main idea in: 'Sorting algorithms include quicksort and mergesort with different tradeoffs'?",
+        "expected_answer": "Sorting algorithms include quicksort and mergesort with different tradeoffs"
+      }
+    ]
+  },
+  "d3c7cc30-613a-4125-915f-944f3a1f3b58": {
+    "created_at": "2026-04-01T10:57:54.782024+00:00",
+    "documents": [
+      {
+        "name": "lecture.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Video transcription unavailable. If your video has subtitles, keep them embedded; otherwise install faster-whisper."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "7a52529d-d97a-453a-8f4a-cdcf9f6cba9d": {
+    "created_at": "2026-04-01T10:57:54.909674+00:00",
+    "documents": [
+      {
+        "name": "https://example.com/article",
+        "content_type": "url_html",
+        "status": "processed",
+        "chars": 64,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "url-1-0",
+        "source": "https://example.com/article",
+        "text": "Probability theory explains random variables and expected value.",
+        "content_type": "url_html"
+      }
+    ],
+    "quiz": []
+  },
+  "ea8a5bb4-e568-4cf3-9dac-d2b88daa0a60": {
+    "created_at": "2026-04-01T10:59:08.818275+00:00",
+    "documents": [
+      {
+        "name": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "content_type": "pdf",
+        "status": "processed",
+        "chars": 19810,
+        "chunks": 26,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "CS60003: High Performance Computer Architecture Instructor: Prof. Rajat Subhra Chakraborty Professor Dept. of Computer Science and Engineering Indian Institute of Technology Kharagpur Kharagpur, West Bengal, India 721302 E-mail: rschakraborty@cse.iitkgp.ac.in IIT KHARAGPUR Memory Hierarchy Design – 1: Fundamentals Different Levels of Memory Indian Institute of Technology Kharagpur The typical levels in the hierarchy slow down and get larger as we move away from the processor for a large workstation or small server. Embedded computers might have no disk storage and much smaller memories and caches. Increasingly, FLASH is replacing magnetic disks, at least for first level file storage. The access times increase as we move to lower levels of the hierarchy, which makes it feasible to manage the transfer less responsively. The implementation technology shows the typical technology used for th",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-1",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "hy, which makes it feasible to manage the transfer less responsively. The implementation technology shows the typical technology used for these functions. The access time is given in nanoseconds for typical values in 2017; these times will decrease over time. Bandwidth is given in megabytes per second between levels in the memory hierarchy. Bandwidth for disk/FLASH storage includes both the media and the buffered interfaces. H&P CA:A QA (6th. Ed.) Typical Memory Hierarchy Indian Institute of Technology Kharagpur The levels in a typical memory hierarchy in a personal mobile device (PMD), such as a cell phone or tablet (A), in a laptop or desktop computer (B), and in a server (C). As we move farther away from the processor, the memory in the level below becomes slower and larger. Note that the time units change by a factor of 109 from picoseconds to milliseconds in the case of magnetic dis",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-2",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "w becomes slower and larger. Note that the time units change by a factor of 109 from picoseconds to milliseconds in the case of magnetic disks and that the size units change by a factor of 1010 from thousands of bytes to tens of terabytes. If we were to add warehouse-sized computers, as opposed to just servers, the capacity scale would increase by three to six orders of magnitude. Solid-state drives (SSDs) composed of Flash are used exclusively in PMDs, and heavily in both laptops and desktops. In many desktops, the primary storage system is SSD, and expansion disks are primarily hard disk drives (HDDs). Likewise, many servers mix SSDs and HDDs. H&P CA:A QA (6th. Ed.) Processor-Memory Performance Gap Indian Institute of Technology Kharagpur Starting with 1980 performance as a baseline, the gap in performance, measured as the difference in the time between processor memory requests (for a",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-3",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "with 1980 performance as a baseline, the gap in performance, measured as the difference in the time between processor memory requests (for a single processor or core) and the latency of a DRAM access, is plotted over time. In mid- 2017, AMD, Intel and Nvidia all announced chip sets using versions of HBM technology. Note that the vertical axis must be on a logarithmic scale to record the size of the processor-DRAM performance gap. The memory baseline is 64 KiB DRAM in 1980, with a 1.07 per year performance improvement in latency (see Figure 2.4 on page 88). The processor line assumes a 1.25 improvement per year until 1986, a 1.52 improvement until 2000, a 1.20 improvement between 2000 and 2005, and only small improvements in processor performance (on a per-core basis) between 2005 and 2015. As you can see, until 2010 memory access times in DRAM improved slowly but consistently; since 2010",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-4",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "a per-core basis) between 2005 and 2015. As you can see, until 2010 memory access times in DRAM improved slowly but consistently; since 2010 the improvement in access time has reduced, as compared with the earlier periods, although there have been continued improvements in bandwidth. H&P CA:A QA (6th. Ed.) Disk Storage Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) • Nonvolatile, rotating magnetic storage • Important concepts: sector, track, cylinder Disk Access Example Indian Institute of Technology Kharagpur  Given:  512B sector, 15,000rpm, 4ms average seek time, 100MB/s transfer rate, 0.2ms controller overhead, idle disk  Average read time:  4ms seek time + ½ / (15,000/60) = 2ms rotational latency + 512 / 100MB/s = 0.005ms transfer time + 0.2ms controller delay = 6.2ms  If actual average seek time is 1 ms:  Average read time = 3.2 ms Disk Performance Issues Indi",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-5",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "nsfer time + 0.2ms controller delay = 6.2ms  If actual average seek time is 1 ms:  Average read time = 3.2 ms Disk Performance Issues Indian Institute of Technology Kharagpur  Manufacturers quote average seek time  Based on all possible seeks  Locality and OS scheduling lead to smaller actual average seek times  Smart disk controller allocate physical sectors on disk  Present logical sector interface to host  SCSI, ATA, SATA  Disk drives include caches  Pre-fetch sectors in anticipation of access  Avoid seek and rotational delay Memory Technology Indian Institute of Technology Kharagpur  Static RAM (SRAM)  0.5ns – 2.5ns, $2000 – $5000 per GB  Dynamic RAM (DRAM)  50ns – 70ns, $20 – $75 per GB  Ideal memory should have:  Access time of SRAM  Capacity and cost/GB of disk Main Memory: DRAM Indian Institute of Technology Kharagpur  Data stored as a charge in a capacitor  S",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-6",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " SRAM  Capacity and cost/GB of disk Main Memory: DRAM Indian Institute of Technology Kharagpur  Data stored as a charge in a capacitor  Single transistor used to access the charge  Must periodically be refreshed (read content and write again) H&P CA:A QA (6th. Ed.) DRAM Size Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Capacity and access times for DDR SDRAMs by year of production. Access time is for a random memory word and assumes a new row must be opened. If the row is in a different bank, we assume the bank is precharged; if the row is not open, then a precharge is required, and the access time is longer. As the number of banks has increased, the ability to hide the precharge time has also increased. DDR4 SDRAMs were initially expected in 2014, but did not begin production until early 2016. DRAM Performance Improvement Indian Institute of Technology Kharagpur ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-7",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "lly expected in 2014, but did not begin production until early 2016. DRAM Performance Improvement Indian Institute of Technology Kharagpur  Row buffer  Allows several words to be read and refreshed in parallel  Synchronous DRAM  Allows for consecutive accesses in bursts without needing to send each address  Improves bandwidth  DRAM banking:  Allows simultaneous access to multiple DRAMs  Improves bandwidth Cache Memory Indian Institute of Technology Kharagpur  Cache memory: the level of memory closest to the CPU  SRAM-type circuits, faster than DRAM, but larger and more power-hungry!  Given address access sequence X1, X2, …. , X n-1, Xn , where each Xi is a main memory address, decide:  Is data present at all?  Where do we look for it? H&P CA:A QA (6th. Ed.) Direct Mapped Cache Indian Institute of Technology Kharagpur  Location determined by address  Cache Block (or Cache L",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-8",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "P CA:A QA (6th. Ed.) Direct Mapped Cache Indian Institute of Technology Kharagpur  Location determined by address  Cache Block (or Cache Line): unit of data storage in cache  Direct mapped: only one choice  Cache Index = (Block address) % (No. of blocks in cache)  No. of blocks is a power of 2  Use low-order bits of block address as index  e.g. 8 blocks => lower 3-bits are index bits  Block size (usually in kB) is very important factor in calculations! H&P CA:A QA (6th. Ed.) Direct Mapped Cache Organization: Tags and Valid Bits Indian Institute of Technology Kharagpur  Assume: Block size = 1 word  Assume: 1 word = 4 bytes  Block offset = word offset = 2 bits in address (to address the 4 bytes individually)  Tag bits: uniquely identify the block  Valid bit: is the data valid?  Valid bit: 1 = present, 0 = not present  Initial value of valid bit: 0 H&P CA:A QA (6th. Ed.) Exam",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-9",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " block  Valid bit: is the data valid?  Valid bit: 1 = present, 0 = not present  Initial value of valid bit: 0 H&P CA:A QA (6th. Ed.) Example: Larger Block Size Indian Institute of Technology Kharagpur  64 blocks, 16 bytes/block  To what block number does address 1200 map?  Block address = 1200/16 = 75  Block number = 75 (mod 64) = 11 H&P CA:A QA (6th. Ed.) Tag Index Offset 03491031 4 bits6 bits22 bits Cache Operation Example Indian Institute of Technology Kharagpur  Total 8 blocks in cache, 1 word/block, direct mapped  Initial state: H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) In",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-10",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "h. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Block Size Considerations Indian Institute of Technology Kharagpur  Larger blocks should reduce miss rate  Due to spatial locality  But in a fixed-sized cache  Larger blocks ⇒ fewer of them  More competition ⇒ increased miss rate  Larger blocks ⇒ pollution  Larger miss penalty  Can override benefit of reduced miss rate  Early restart and critical-word-first can help Example: Cache in Intrinsity FastMATH Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Direct mapped  32-bit addresses  8-bit index => 256 blocks  Word size: 4 bytes (32 bits)  Block size: 16 words => 6",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-11",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "CA:A QA (6th. Ed.)  Direct mapped  32-bit addresses  8-bit index => 256 blocks  Word size: 4 bytes (32 bits)  Block size: 16 words => 64 bytes (512 bits)  Cache size: (for the data blocks only) 256 blocks * (64 bytes/block) = 16 kB  Block offset (4 bits) selects one of the 16 possible words using a 16:1 MUX, and returns to processor Cache Misses Indian Institute of Technology Kharagpur  On cache hit, CPU proceeds normally  On cache miss  Stall the CPU pipeline  Fetch block from next level of hierarchy (~100 clock cycles penalty)  Instruction cache miss  Restart instruction fetch  Data cache miss  Complete data access Associative Caches Indian Institute of Technology Kharagpur  Basic idea: give more options to map a memory block to the cache  Fully Associative  Allow a given block to go in any cache entry  Requires all entries to be searched at once  Tag comparator per",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-12",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " cache  Fully Associative  Allow a given block to go in any cache entry  Requires all entries to be searched at once  Tag comparator per entry => expensive  n-way Set Associative  Each set contains n entries  # of Blocks in cache = (# of sets) * (associativity) = (# of sets) * n  Block number determines set:  Set no. = Block no. % (# of sets)  Search all entries in a given set at once  n tag comparators => less expensive than fully associative cache  Note: Direct mapped cache is 1-way set associative! Associative Cache Examples Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Spectrum of Associativity (cache with total 8 blocks) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Index is basically set number!  As associativity increases => # of sets decreases => # of index bits decreases  Fully associative cache: no index! Example: 4-way Set As",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-13",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "  As associativity increases => # of sets decreases => # of index bits decreases  Fully associative cache: no index! Example: 4-way Set Associative Cache Organization Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) How Much Associativity? Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Observation: Associativity increase => decrease of miss rate  But with diminishing returns!  Simulation of a system with 64 kB D-cache, block size = 16 words, SPEC2000 benchmark suite, gives miss rates:  1-way (direct mapped): 10.3%  2-way: 8.6%  4-way: 8.3%  8-way: 8.1%  Associativity > 8 is rare  Fully associative caches are usually small, and usage is limited! Which Block to Replace? (Replacement Policies) Indian Institute of Technology Kharagpur  Direct-mapped => no choice!  Set associative:  Prefer non-valid entry (valid bit =0), if there is one  Otherwi",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-14",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " of Technology Kharagpur  Direct-mapped => no choice!  Set associative:  Prefer non-valid entry (valid bit =0), if there is one  Otherwise, have to choose among entries in the set  Two main policies: Random, Least-recently Used (LRU), First-in first-out (FIFO)  Random replacement: randomly select the block to replace  Simple to implement  Uses hardware pseudo-random number generator  LRU replacement: replace the one unused for the longest time  Difficult to implement, especially for higher associativity  Usually approximations are used  FIFO: simple to implement (an approximation of LRU)  Random replacement gives approx. similar performance as LRU for high associativity! Associativity Example Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Total no. of blocks: 4  Block address access sequence: 0, 8, 0, 6, 8  Direct mapped: Associativity Example (contd.) I",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-15",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "CA:A QA (6th. Ed.)  Total no. of blocks: 4  Block address access sequence: 0, 8, 0, 6, 8  Direct mapped: Associativity Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  2-way set associative => # of sets = (# of blocks) / 2 = 4 / 2 = 2  LRU replacement policy  Note: set index = (block address) % (# of sets) Associativity Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Fully associative: cache still has space for 4 blocks  Note: no index bits! Types of Misses Indian Institute of Technology Kharagpur  Compulsory Miss (a.k.a. cold-start miss / first-reference miss):  The very first access to a block cannot be in the cache  It is the cache miss rate of infinite capacity  Capacity Misses:  In addition to compulsory misses  It is the miss rate if the cache is fully-associative cache  The cache cannot contain all t",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-16",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "ty Misses:  In addition to compulsory misses  It is the miss rate if the cache is fully-associative cache  The cache cannot contain all the blocks needed during execution  Repeatedly, blocks will be discarded and later retrieved after miss  Conflict Misses (a.k.a. collision misses):  In addition to compulsory and capacity misses  Happens mostly in direct-mapped and set-associative caches  Too many requests (> n) for a n-way Set Associative Cache hitting the same set! Write-Hit Policies Indian Institute of Technology Kharagpur  Simple option: on data-write hit, could just update the block in cache  But then cache and memory would be inconsistent (why is this bad?)  Write-through: also update memory  But makes each memory write take (much) longer!  e.g., if base CPI = 1, 10% of instructions are stores, write to memory takes 100 cycles  Effective CPI = 1 + 0.1×100 = 11  Solut",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-17",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "longer!  e.g., if base CPI = 1, 10% of instructions are stores, write to memory takes 100 cycles  Effective CPI = 1 + 0.1×100 = 11  Solution: write buffer  Holds data waiting to be written to memory  CPU continues immediately  Only stalls on write if write buffer is already full Write-Hit Policies (contd.) Indian Institute of Technology Kharagpur  Alternative: Write-Back: On data-write hit, just update the block in cache  Keep track of whether each block is dirty  When a dirty block is replaced  Write it back to memory  Can use a write buffer to allow replacing block to be read first  Step-1: Store block to be updated in memory in write buffer  Step-2: Update block in cache by reading from memory  Step-3: Then, send block waiting in write buffer to memory More difficult to implement! What Happens on Write-Miss? Indian Institute of Technology Kharagpur  Two options (based ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-18",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "te buffer to memory More difficult to implement! What Happens on Write-Miss? Indian Institute of Technology Kharagpur  Two options (based on cache block update policies):  Write-Allocate:  A block is allocated on a write miss  If block to be replaced is dirty, first it is written to lower levels  Similar to how read misses are handled  Subsequently, a write hit happens because of the updated block  No-Write-Allocate:  Write misses do not affect the contents of cache!  Instead, the block is modified only in the lower-level memory!  Usually followed combinations of (Write Policy, Write Miss):  Write-Back-with-Write-Allocate  Write-Through-with-No-Write-Allocate Write-Back-with-Write-Allocate Indian Institute of Technology Kharagpur Source: Wikipedia Observation: blocks that are written repeatedly but never read, remain in the cache, keep on getting updated repeatedly because o",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-19",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " Wikipedia Observation: blocks that are written repeatedly but never read, remain in the cache, keep on getting updated repeatedly because of processor write operations on it, until replaced because of conflict! Write-Through-with-No-Write-Allocate Indian Institute of Technology Kharagpur Source: Wikipedia  Reasoning behind this peculiar strategy: even if the cache block is updated, anyways it has to be still immediately updated in lower memory because of Write- Through), so what’s the point of replacing the existing block?  Observation: cache blocks which are being written repeatedly, will result in repeated write misses, until there is a read miss and the cache block is updated Virtual Memory Indian Institute of Technology Kharagpur  Use main memory as a “cache” for secondary (disk) storage  Managed jointly by CPU hardware and OS  Programs share main memory  Each gets a private v",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-20",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "mory as a “cache” for secondary (disk) storage  Managed jointly by CPU hardware and OS  Programs share main memory  Each gets a private virtual address space holding its frequently used code and data  Protection from other programs  CPU and OS translate V.A. to P.A.  V.M. quanta of memory is called “page”  P.M. page: “frame”  “Page table” (in main memory): contains information about V.A. to P.A. translation  “Page fault”: required frame is not in main memory => millions of clock cycles required to handle the fault (interrupt-driven, OS-assisted) Example: Address Translation Indian Institute of Technology Kharagpur  Assume fixed-sized (4 kB) pages, 32-bit V.A., 30-bit P.A. H&P CA:A QA (6th. Ed.) Example: Mapping Pages to Storage (simplified picture) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Fast Address Translation Indian Institute of Technology Kharagpur ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-21",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "picture) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Fast Address Translation Indian Institute of Technology Kharagpur  Address translation would appear to require an extra memory reference  One to access the PTE, and next to access the page in memory!  Observation: access to page tables also follows principle of locality!  So, use a fast cache of PTEs within the CPU  Called a Translation Look-aside Buffer (TLB)  Typical: 16–512 PTEs, 0.5–1 cycle for hit, 10–100 cycles for miss, 0.01%–1% miss rate  One type of cache in which Fully Associative structure is common!  Misses could be handled by hardware or software Example: Using TLB Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) TLB Misses Indian Institute of Technology Kharagpur  TLB miss indicates:  Case-(1): page present in memory, but PTE not in TLB  case-(2): page not present in memory  ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-22",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " Technology Kharagpur  TLB miss indicates:  Case-(1): page present in memory, but PTE not in TLB  case-(2): page not present in memory  Must recognize TLB miss before destination register is overwritten  Raise (hardware) exception  Handler copies PTE from memory to TLB  Then restarts instruction  If page is not present, page fault will occur!  The reference and dirty bits of the TLB entry being replaced needs to be updated in the corresponding PTE! Page Fault Handler Indian Institute of Technology Kharagpur  Use faulting virtual address to find PTE  Locate page on disk  Choose page to replace  If dirty, write to disk  Read page into memory and update page table  Make process runnable again (bring to “Ready” state)  Restart from faulting instruction TLB and Cache Interaction Indian Institute of Technology Kharagpur  Virtually-addressed caches: “Virtual cache”  Have many ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-23",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "ng instruction TLB and Cache Interaction Indian Institute of Technology Kharagpur  Virtually-addressed caches: “Virtual cache”  Have many shortcomings  CPU generates virtual (logical) addresses  If L1 cache tag uses physical address:  Needs to translate each address before cache lookup  It will make it difficult to make L1 cache fast!  Alternative: use virtual address tag in TLB!  Combine best of both worlds!  Virtually Addressed, Physically Tagged (VIPT) Cache  Very commonly adopted Example-1: VIPT Cache (L1, Direct Mapped, 4 bytes per word, 16 words per block, i.e. 64 bytes per block) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Note: multiplexor to select 1 out of 16 words in a block is not shown here! 32-bit Virtual Addresses 32-bit Physical Addresses 6-bit block offset, i.e. 64 byte blocks 12-bit page offset, i.e. 4 kB page size Example-2: VIPT Cache (L1",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-24",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "ddresses 32-bit Physical Addresses 6-bit block offset, i.e. 64 byte blocks 12-bit page offset, i.e. 4 kB page size Example-2: VIPT Cache (L1 and L2) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) 64-bit Virtual Address 40-bit Physical Address 16kB pages (14-bit page offset) 64-byte blocks (6-bit block offset) TLB: 27 sets, 2-way s.a. L1: direct mapped, 2 8 blocks, 64 bytes each block => 16 kB L1 L2: 2 14 sets, 4-way s.a., 64 bytes each block => 4 MB L2 Managing Large V.A.: Multi-level Page Tables (AMD Opteron) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) 48-bit V.A. used (out of 64 address bits) Last 16 bits sign-extended 4 levels of page tables 512 entries in each page table Each PTE: 8 bytes CR: control register CR3 also known as: Page Table Base Register (PTBR) 12-bit page offset => 4 kB page size Each page table fits in exactly one page! Allows 4 M",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-25",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "CR3 also known as: Page Table Base Register (PTBR) 12-bit page offset => 4 kB page size Each page table fits in exactly one page! Allows 4 MB pages => 3-level page table Example Cache Configuration-1: Intel i7 6700 (~2017) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) TLB has multiple levels L1, L2: private to each core L3: shared among all cores Example Cache Configuration-2: Intel Xeon 6+ (2026) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) 12 “chiplets”, each with 24 cores => 288 cores 4 cores together form a “group” L1 cache: 64 kB, private to each core L2 cache: 4 MB shared per group, i.e., 1 MB per core (in a group) L3 cache: 1152 MB shared among all cores, i.e., 4 MB per core",
+        "content_type": "pdf"
+      }
+    ],
+    "quiz": []
+  },
+  "c306cef4-7f42-4f02-9430-1ad07fd15687": {
+    "created_at": "2026-04-01T11:06:21.497236+00:00",
+    "documents": [
+      {
+        "name": "20241017125458.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Audio transcription unavailable. Install faster-whisper for CPU transcription fallback."
+      },
+      {
+        "name": "20250207102435.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Audio transcription unavailable. Install faster-whisper for CPU transcription fallback."
+      },
+      {
+        "name": "https://www.google.com/imgres?q=ms%20coco&imgurl=https%3A%2F%2Fcocodataset.org%2Fimages%2Fcoco-logo.png&imgrefurl=https%3A%2F%2Fcocodataset.org%2F&docid=QnxxCTczvwS6QM&tbnid=a5vYHDP9wplD4M&vet=12ahUKEwih6Y2xwcyTAxVkkK8BHVqYAAUQnPAOegQIHBAB..i&w=2502&h=774&hcb=2&ved=2ahUKEwih6Y2xwcyTAxVkkK8BHVqYAAUQnPAOegQIHBAB",
+        "content_type": "url_image",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "OCR unavailable. Install tesseract + pytesseract to enable image text extraction."
+      },
+      {
+        "name": "https://www.google.com/imgres?q=ms%20coco&imgurl=https%3A%2F%2Fstorage.googleapis.com%2Fkaggle-datasets-images%2F3015609%2F5186786%2Fbe5c1dee15d3ffcc0d5fcb6e5fb5b3fe%2Fdataset-card.png%3Ft%3D2023-03-18-11-57-56&imgrefurl=https%3A%2F%2Fwww.kaggle.com%2Fdatasets%2Fsabahesaraki%2F2017-2017&docid=de-kGz-nkFZ_BM&tbnid=f2Skc6aHocPdUM&vet=12ahUKEwih6Y2xwcyTAxVkkK8BHVqYAAUQnPAOegQIHxAB..i&w=1200&h=1200&hcb=2&ved=2ahUKEwih6Y2xwcyTAxVkkK8BHVqYAAUQnPAOegQIHxAB",
+        "content_type": "url_image",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "OCR unavailable. Install tesseract + pytesseract to enable image text extraction."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
   }
 }
