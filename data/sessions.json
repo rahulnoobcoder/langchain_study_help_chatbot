@@ -1333,5 +1333,516 @@
     ],
     "chunks": [],
     "quiz": []
+  },
+  "6a4d9b44-b186-4115-86ce-d40d049a45c4": {
+    "created_at": "2026-04-01T11:10:26.680564+00:00",
+    "documents": [
+      {
+        "name": "notes.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 72,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "notes.txt",
+        "text": "Neural networks use layered transformations for representation learning.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": []
+  },
+  "edf9280f-b9e5-4578-8167-9121a6994438": {
+    "created_at": "2026-04-01T11:10:29.049423+00:00",
+    "documents": [
+      {
+        "name": "study.txt",
+        "content_type": "text",
+        "status": "processed",
+        "chars": 76,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "study.txt",
+        "text": "Sorting algorithms include quicksort and mergesort with different tradeoffs.",
+        "content_type": "text"
+      }
+    ],
+    "quiz": [
+      {
+        "question_id": "q1",
+        "question": "What is the main idea in: 'Sorting algorithms include quicksort and mergesort with different tradeoffs'?",
+        "expected_answer": "Sorting algorithms include quicksort and mergesort with different tradeoffs"
+      }
+    ]
+  },
+  "79bc8b71-a371-4ba8-9f3f-7c115a565532": {
+    "created_at": "2026-04-01T11:10:33.879733+00:00",
+    "documents": [
+      {
+        "name": "lecture.mp4",
+        "content_type": "video",
+        "status": "processed_with_notes",
+        "chars": 0,
+        "chunks": 0,
+        "warning": "Audio transcription unavailable. Install faster-whisper for CPU transcription fallback."
+      }
+    ],
+    "chunks": [],
+    "quiz": []
+  },
+  "744672d7-58ac-45eb-9b5f-1fbb40774ab3": {
+    "created_at": "2026-04-01T11:12:15.963089+00:00",
+    "documents": [
+      {
+        "name": "https://example.com/article",
+        "content_type": "url_html",
+        "status": "processed",
+        "chars": 64,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "url-1-0",
+        "source": "https://example.com/article",
+        "text": "Probability theory explains random variables and expected value.",
+        "content_type": "url_html"
+      }
+    ],
+    "quiz": []
+  },
+  "02041a79-9281-4a6a-9e1e-92c0ed812eb4": {
+    "created_at": "2026-04-01T11:13:55.278888+00:00",
+    "documents": [
+      {
+        "name": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "content_type": "pdf",
+        "status": "processed",
+        "chars": 19810,
+        "chunks": 26,
+        "warning": null
+      },
+      {
+        "name": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "content_type": "pdf",
+        "status": "processed",
+        "chars": 15784,
+        "chunks": 21,
+        "warning": null
+      },
+      {
+        "name": "Topic_1_Introduction.pdf",
+        "content_type": "pdf",
+        "status": "processed",
+        "chars": 7967,
+        "chunks": 11,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "CS60003: High Performance Computer Architecture Instructor: Prof. Rajat Subhra Chakraborty Professor Dept. of Computer Science and Engineering Indian Institute of Technology Kharagpur Kharagpur, West Bengal, India 721302 E-mail: rschakraborty@cse.iitkgp.ac.in IIT KHARAGPUR Memory Hierarchy Design – 1: Fundamentals Different Levels of Memory Indian Institute of Technology Kharagpur The typical levels in the hierarchy slow down and get larger as we move away from the processor for a large workstation or small server. Embedded computers might have no disk storage and much smaller memories and caches. Increasingly, FLASH is replacing magnetic disks, at least for first level file storage. The access times increase as we move to lower levels of the hierarchy, which makes it feasible to manage the transfer less responsively. The implementation technology shows the typical technology used for th",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-1",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "hy, which makes it feasible to manage the transfer less responsively. The implementation technology shows the typical technology used for these functions. The access time is given in nanoseconds for typical values in 2017; these times will decrease over time. Bandwidth is given in megabytes per second between levels in the memory hierarchy. Bandwidth for disk/FLASH storage includes both the media and the buffered interfaces. H&P CA:A QA (6th. Ed.) Typical Memory Hierarchy Indian Institute of Technology Kharagpur The levels in a typical memory hierarchy in a personal mobile device (PMD), such as a cell phone or tablet (A), in a laptop or desktop computer (B), and in a server (C). As we move farther away from the processor, the memory in the level below becomes slower and larger. Note that the time units change by a factor of 109 from picoseconds to milliseconds in the case of magnetic dis",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-2",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "w becomes slower and larger. Note that the time units change by a factor of 109 from picoseconds to milliseconds in the case of magnetic disks and that the size units change by a factor of 1010 from thousands of bytes to tens of terabytes. If we were to add warehouse-sized computers, as opposed to just servers, the capacity scale would increase by three to six orders of magnitude. Solid-state drives (SSDs) composed of Flash are used exclusively in PMDs, and heavily in both laptops and desktops. In many desktops, the primary storage system is SSD, and expansion disks are primarily hard disk drives (HDDs). Likewise, many servers mix SSDs and HDDs. H&P CA:A QA (6th. Ed.) Processor-Memory Performance Gap Indian Institute of Technology Kharagpur Starting with 1980 performance as a baseline, the gap in performance, measured as the difference in the time between processor memory requests (for a",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-3",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "with 1980 performance as a baseline, the gap in performance, measured as the difference in the time between processor memory requests (for a single processor or core) and the latency of a DRAM access, is plotted over time. In mid- 2017, AMD, Intel and Nvidia all announced chip sets using versions of HBM technology. Note that the vertical axis must be on a logarithmic scale to record the size of the processor-DRAM performance gap. The memory baseline is 64 KiB DRAM in 1980, with a 1.07 per year performance improvement in latency (see Figure 2.4 on page 88). The processor line assumes a 1.25 improvement per year until 1986, a 1.52 improvement until 2000, a 1.20 improvement between 2000 and 2005, and only small improvements in processor performance (on a per-core basis) between 2005 and 2015. As you can see, until 2010 memory access times in DRAM improved slowly but consistently; since 2010",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-4",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "a per-core basis) between 2005 and 2015. As you can see, until 2010 memory access times in DRAM improved slowly but consistently; since 2010 the improvement in access time has reduced, as compared with the earlier periods, although there have been continued improvements in bandwidth. H&P CA:A QA (6th. Ed.) Disk Storage Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) • Nonvolatile, rotating magnetic storage • Important concepts: sector, track, cylinder Disk Access Example Indian Institute of Technology Kharagpur  Given:  512B sector, 15,000rpm, 4ms average seek time, 100MB/s transfer rate, 0.2ms controller overhead, idle disk  Average read time:  4ms seek time + ½ / (15,000/60) = 2ms rotational latency + 512 / 100MB/s = 0.005ms transfer time + 0.2ms controller delay = 6.2ms  If actual average seek time is 1 ms:  Average read time = 3.2 ms Disk Performance Issues Indi",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-5",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "nsfer time + 0.2ms controller delay = 6.2ms  If actual average seek time is 1 ms:  Average read time = 3.2 ms Disk Performance Issues Indian Institute of Technology Kharagpur  Manufacturers quote average seek time  Based on all possible seeks  Locality and OS scheduling lead to smaller actual average seek times  Smart disk controller allocate physical sectors on disk  Present logical sector interface to host  SCSI, ATA, SATA  Disk drives include caches  Pre-fetch sectors in anticipation of access  Avoid seek and rotational delay Memory Technology Indian Institute of Technology Kharagpur  Static RAM (SRAM)  0.5ns – 2.5ns, $2000 – $5000 per GB  Dynamic RAM (DRAM)  50ns – 70ns, $20 – $75 per GB  Ideal memory should have:  Access time of SRAM  Capacity and cost/GB of disk Main Memory: DRAM Indian Institute of Technology Kharagpur  Data stored as a charge in a capacitor  S",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-6",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " SRAM  Capacity and cost/GB of disk Main Memory: DRAM Indian Institute of Technology Kharagpur  Data stored as a charge in a capacitor  Single transistor used to access the charge  Must periodically be refreshed (read content and write again) H&P CA:A QA (6th. Ed.) DRAM Size Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Capacity and access times for DDR SDRAMs by year of production. Access time is for a random memory word and assumes a new row must be opened. If the row is in a different bank, we assume the bank is precharged; if the row is not open, then a precharge is required, and the access time is longer. As the number of banks has increased, the ability to hide the precharge time has also increased. DDR4 SDRAMs were initially expected in 2014, but did not begin production until early 2016. DRAM Performance Improvement Indian Institute of Technology Kharagpur ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-7",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "lly expected in 2014, but did not begin production until early 2016. DRAM Performance Improvement Indian Institute of Technology Kharagpur  Row buffer  Allows several words to be read and refreshed in parallel  Synchronous DRAM  Allows for consecutive accesses in bursts without needing to send each address  Improves bandwidth  DRAM banking:  Allows simultaneous access to multiple DRAMs  Improves bandwidth Cache Memory Indian Institute of Technology Kharagpur  Cache memory: the level of memory closest to the CPU  SRAM-type circuits, faster than DRAM, but larger and more power-hungry!  Given address access sequence X1, X2, …. , X n-1, Xn , where each Xi is a main memory address, decide:  Is data present at all?  Where do we look for it? H&P CA:A QA (6th. Ed.) Direct Mapped Cache Indian Institute of Technology Kharagpur  Location determined by address  Cache Block (or Cache L",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-8",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "P CA:A QA (6th. Ed.) Direct Mapped Cache Indian Institute of Technology Kharagpur  Location determined by address  Cache Block (or Cache Line): unit of data storage in cache  Direct mapped: only one choice  Cache Index = (Block address) % (No. of blocks in cache)  No. of blocks is a power of 2  Use low-order bits of block address as index  e.g. 8 blocks => lower 3-bits are index bits  Block size (usually in kB) is very important factor in calculations! H&P CA:A QA (6th. Ed.) Direct Mapped Cache Organization: Tags and Valid Bits Indian Institute of Technology Kharagpur  Assume: Block size = 1 word  Assume: 1 word = 4 bytes  Block offset = word offset = 2 bits in address (to address the 4 bytes individually)  Tag bits: uniquely identify the block  Valid bit: is the data valid?  Valid bit: 1 = present, 0 = not present  Initial value of valid bit: 0 H&P CA:A QA (6th. Ed.) Exam",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-9",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " block  Valid bit: is the data valid?  Valid bit: 1 = present, 0 = not present  Initial value of valid bit: 0 H&P CA:A QA (6th. Ed.) Example: Larger Block Size Indian Institute of Technology Kharagpur  64 blocks, 16 bytes/block  To what block number does address 1200 map?  Block address = 1200/16 = 75  Block number = 75 (mod 64) = 11 H&P CA:A QA (6th. Ed.) Tag Index Offset 03491031 4 bits6 bits22 bits Cache Operation Example Indian Institute of Technology Kharagpur  Total 8 blocks in cache, 1 word/block, direct mapped  Initial state: H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) In",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-10",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "h. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Cache Operation Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Block Size Considerations Indian Institute of Technology Kharagpur  Larger blocks should reduce miss rate  Due to spatial locality  But in a fixed-sized cache  Larger blocks ⇒ fewer of them  More competition ⇒ increased miss rate  Larger blocks ⇒ pollution  Larger miss penalty  Can override benefit of reduced miss rate  Early restart and critical-word-first can help Example: Cache in Intrinsity FastMATH Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Direct mapped  32-bit addresses  8-bit index => 256 blocks  Word size: 4 bytes (32 bits)  Block size: 16 words => 6",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-11",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "CA:A QA (6th. Ed.)  Direct mapped  32-bit addresses  8-bit index => 256 blocks  Word size: 4 bytes (32 bits)  Block size: 16 words => 64 bytes (512 bits)  Cache size: (for the data blocks only) 256 blocks * (64 bytes/block) = 16 kB  Block offset (4 bits) selects one of the 16 possible words using a 16:1 MUX, and returns to processor Cache Misses Indian Institute of Technology Kharagpur  On cache hit, CPU proceeds normally  On cache miss  Stall the CPU pipeline  Fetch block from next level of hierarchy (~100 clock cycles penalty)  Instruction cache miss  Restart instruction fetch  Data cache miss  Complete data access Associative Caches Indian Institute of Technology Kharagpur  Basic idea: give more options to map a memory block to the cache  Fully Associative  Allow a given block to go in any cache entry  Requires all entries to be searched at once  Tag comparator per",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-12",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " cache  Fully Associative  Allow a given block to go in any cache entry  Requires all entries to be searched at once  Tag comparator per entry => expensive  n-way Set Associative  Each set contains n entries  # of Blocks in cache = (# of sets) * (associativity) = (# of sets) * n  Block number determines set:  Set no. = Block no. % (# of sets)  Search all entries in a given set at once  n tag comparators => less expensive than fully associative cache  Note: Direct mapped cache is 1-way set associative! Associative Cache Examples Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Spectrum of Associativity (cache with total 8 blocks) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Index is basically set number!  As associativity increases => # of sets decreases => # of index bits decreases  Fully associative cache: no index! Example: 4-way Set As",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-13",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "  As associativity increases => # of sets decreases => # of index bits decreases  Fully associative cache: no index! Example: 4-way Set Associative Cache Organization Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) How Much Associativity? Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Observation: Associativity increase => decrease of miss rate  But with diminishing returns!  Simulation of a system with 64 kB D-cache, block size = 16 words, SPEC2000 benchmark suite, gives miss rates:  1-way (direct mapped): 10.3%  2-way: 8.6%  4-way: 8.3%  8-way: 8.1%  Associativity > 8 is rare  Fully associative caches are usually small, and usage is limited! Which Block to Replace? (Replacement Policies) Indian Institute of Technology Kharagpur  Direct-mapped => no choice!  Set associative:  Prefer non-valid entry (valid bit =0), if there is one  Otherwi",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-14",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " of Technology Kharagpur  Direct-mapped => no choice!  Set associative:  Prefer non-valid entry (valid bit =0), if there is one  Otherwise, have to choose among entries in the set  Two main policies: Random, Least-recently Used (LRU), First-in first-out (FIFO)  Random replacement: randomly select the block to replace  Simple to implement  Uses hardware pseudo-random number generator  LRU replacement: replace the one unused for the longest time  Difficult to implement, especially for higher associativity  Usually approximations are used  FIFO: simple to implement (an approximation of LRU)  Random replacement gives approx. similar performance as LRU for high associativity! Associativity Example Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Total no. of blocks: 4  Block address access sequence: 0, 8, 0, 6, 8  Direct mapped: Associativity Example (contd.) I",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-15",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "CA:A QA (6th. Ed.)  Total no. of blocks: 4  Block address access sequence: 0, 8, 0, 6, 8  Direct mapped: Associativity Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  2-way set associative => # of sets = (# of blocks) / 2 = 4 / 2 = 2  LRU replacement policy  Note: set index = (block address) % (# of sets) Associativity Example (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Fully associative: cache still has space for 4 blocks  Note: no index bits! Types of Misses Indian Institute of Technology Kharagpur  Compulsory Miss (a.k.a. cold-start miss / first-reference miss):  The very first access to a block cannot be in the cache  It is the cache miss rate of infinite capacity  Capacity Misses:  In addition to compulsory misses  It is the miss rate if the cache is fully-associative cache  The cache cannot contain all t",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-16",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "ty Misses:  In addition to compulsory misses  It is the miss rate if the cache is fully-associative cache  The cache cannot contain all the blocks needed during execution  Repeatedly, blocks will be discarded and later retrieved after miss  Conflict Misses (a.k.a. collision misses):  In addition to compulsory and capacity misses  Happens mostly in direct-mapped and set-associative caches  Too many requests (> n) for a n-way Set Associative Cache hitting the same set! Write-Hit Policies Indian Institute of Technology Kharagpur  Simple option: on data-write hit, could just update the block in cache  But then cache and memory would be inconsistent (why is this bad?)  Write-through: also update memory  But makes each memory write take (much) longer!  e.g., if base CPI = 1, 10% of instructions are stores, write to memory takes 100 cycles  Effective CPI = 1 + 0.1×100 = 11  Solut",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-17",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "longer!  e.g., if base CPI = 1, 10% of instructions are stores, write to memory takes 100 cycles  Effective CPI = 1 + 0.1×100 = 11  Solution: write buffer  Holds data waiting to be written to memory  CPU continues immediately  Only stalls on write if write buffer is already full Write-Hit Policies (contd.) Indian Institute of Technology Kharagpur  Alternative: Write-Back: On data-write hit, just update the block in cache  Keep track of whether each block is dirty  When a dirty block is replaced  Write it back to memory  Can use a write buffer to allow replacing block to be read first  Step-1: Store block to be updated in memory in write buffer  Step-2: Update block in cache by reading from memory  Step-3: Then, send block waiting in write buffer to memory More difficult to implement! What Happens on Write-Miss? Indian Institute of Technology Kharagpur  Two options (based ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-18",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "te buffer to memory More difficult to implement! What Happens on Write-Miss? Indian Institute of Technology Kharagpur  Two options (based on cache block update policies):  Write-Allocate:  A block is allocated on a write miss  If block to be replaced is dirty, first it is written to lower levels  Similar to how read misses are handled  Subsequently, a write hit happens because of the updated block  No-Write-Allocate:  Write misses do not affect the contents of cache!  Instead, the block is modified only in the lower-level memory!  Usually followed combinations of (Write Policy, Write Miss):  Write-Back-with-Write-Allocate  Write-Through-with-No-Write-Allocate Write-Back-with-Write-Allocate Indian Institute of Technology Kharagpur Source: Wikipedia Observation: blocks that are written repeatedly but never read, remain in the cache, keep on getting updated repeatedly because o",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-19",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " Wikipedia Observation: blocks that are written repeatedly but never read, remain in the cache, keep on getting updated repeatedly because of processor write operations on it, until replaced because of conflict! Write-Through-with-No-Write-Allocate Indian Institute of Technology Kharagpur Source: Wikipedia  Reasoning behind this peculiar strategy: even if the cache block is updated, anyways it has to be still immediately updated in lower memory because of Write- Through), so what’s the point of replacing the existing block?  Observation: cache blocks which are being written repeatedly, will result in repeated write misses, until there is a read miss and the cache block is updated Virtual Memory Indian Institute of Technology Kharagpur  Use main memory as a “cache” for secondary (disk) storage  Managed jointly by CPU hardware and OS  Programs share main memory  Each gets a private v",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-20",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "mory as a “cache” for secondary (disk) storage  Managed jointly by CPU hardware and OS  Programs share main memory  Each gets a private virtual address space holding its frequently used code and data  Protection from other programs  CPU and OS translate V.A. to P.A.  V.M. quanta of memory is called “page”  P.M. page: “frame”  “Page table” (in main memory): contains information about V.A. to P.A. translation  “Page fault”: required frame is not in main memory => millions of clock cycles required to handle the fault (interrupt-driven, OS-assisted) Example: Address Translation Indian Institute of Technology Kharagpur  Assume fixed-sized (4 kB) pages, 32-bit V.A., 30-bit P.A. H&P CA:A QA (6th. Ed.) Example: Mapping Pages to Storage (simplified picture) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Fast Address Translation Indian Institute of Technology Kharagpur ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-21",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "picture) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Fast Address Translation Indian Institute of Technology Kharagpur  Address translation would appear to require an extra memory reference  One to access the PTE, and next to access the page in memory!  Observation: access to page tables also follows principle of locality!  So, use a fast cache of PTEs within the CPU  Called a Translation Look-aside Buffer (TLB)  Typical: 16–512 PTEs, 0.5–1 cycle for hit, 10–100 cycles for miss, 0.01%–1% miss rate  One type of cache in which Fully Associative structure is common!  Misses could be handled by hardware or software Example: Using TLB Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) TLB Misses Indian Institute of Technology Kharagpur  TLB miss indicates:  Case-(1): page present in memory, but PTE not in TLB  case-(2): page not present in memory  ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-22",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": " Technology Kharagpur  TLB miss indicates:  Case-(1): page present in memory, but PTE not in TLB  case-(2): page not present in memory  Must recognize TLB miss before destination register is overwritten  Raise (hardware) exception  Handler copies PTE from memory to TLB  Then restarts instruction  If page is not present, page fault will occur!  The reference and dirty bits of the TLB entry being replaced needs to be updated in the corresponding PTE! Page Fault Handler Indian Institute of Technology Kharagpur  Use faulting virtual address to find PTE  Locate page on disk  Choose page to replace  If dirty, write to disk  Read page into memory and update page table  Make process runnable again (bring to “Ready” state)  Restart from faulting instruction TLB and Cache Interaction Indian Institute of Technology Kharagpur  Virtually-addressed caches: “Virtual cache”  Have many ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-23",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "ng instruction TLB and Cache Interaction Indian Institute of Technology Kharagpur  Virtually-addressed caches: “Virtual cache”  Have many shortcomings  CPU generates virtual (logical) addresses  If L1 cache tag uses physical address:  Needs to translate each address before cache lookup  It will make it difficult to make L1 cache fast!  Alternative: use virtual address tag in TLB!  Combine best of both worlds!  Virtually Addressed, Physically Tagged (VIPT) Cache  Very commonly adopted Example-1: VIPT Cache (L1, Direct Mapped, 4 bytes per word, 16 words per block, i.e. 64 bytes per block) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Note: multiplexor to select 1 out of 16 words in a block is not shown here! 32-bit Virtual Addresses 32-bit Physical Addresses 6-bit block offset, i.e. 64 byte blocks 12-bit page offset, i.e. 4 kB page size Example-2: VIPT Cache (L1",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-24",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "ddresses 32-bit Physical Addresses 6-bit block offset, i.e. 64 byte blocks 12-bit page offset, i.e. 4 kB page size Example-2: VIPT Cache (L1 and L2) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) 64-bit Virtual Address 40-bit Physical Address 16kB pages (14-bit page offset) 64-byte blocks (6-bit block offset) TLB: 27 sets, 2-way s.a. L1: direct mapped, 2 8 blocks, 64 bytes each block => 16 kB L1 L2: 2 14 sets, 4-way s.a., 64 bytes each block => 4 MB L2 Managing Large V.A.: Multi-level Page Tables (AMD Opteron) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) 48-bit V.A. used (out of 64 address bits) Last 16 bits sign-extended 4 levels of page tables 512 entries in each page table Each PTE: 8 bytes CR: control register CR3 also known as: Page Table Base Register (PTBR) 12-bit page offset => 4 kB page size Each page table fits in exactly one page! Allows 4 M",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-25",
+        "source": "Topic_6_Memory_Hierarchy_Design_Fundamentals.pdf",
+        "text": "CR3 also known as: Page Table Base Register (PTBR) 12-bit page offset => 4 kB page size Each page table fits in exactly one page! Allows 4 MB pages => 3-level page table Example Cache Configuration-1: Intel i7 6700 (~2017) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) TLB has multiple levels L1, L2: private to each core L3: shared among all cores Example Cache Configuration-2: Intel Xeon 6+ (2026) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) 12 “chiplets”, each with 24 cores => 288 cores 4 cores together form a “group” L1 cache: 64 kB, private to each core L2 cache: 4 MB shared per group, i.e., 1 MB per core (in a group) L3 cache: 1152 MB shared among all cores, i.e., 4 MB per core",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-0",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "CS60003: High Performance Computer Architecture Instructor: Prof. Rajat Subhra Chakraborty Professor Dept. of Computer Science and Engineering Indian Institute of Technology Kharagpur Kharagpur, West Bengal, India 721302 E-mail: rschakraborty@cse.iitkgp.ac.in IIT KHARAGPUR Introduction to RISC-V Pipelining What is Pipelining? Indian Institute of Technology Kharagpur  A fundamental technique to perform overlapped instruction execution  Used in most modern processors (even low-end ones)  Exploits Instruction-level Parallelism (ILP)  Results in higher throughput  Once pipeline fills-up, (ideally) one instruction is executed per clock cycle  n pipeline stages => throughput improves by a factor n (ideal speedup)  Enables higher clock frequency  Idea: do a small part of the of the work per clock cycle  Disadvantages:  Ideal throughput is hard to achieve because of pipeline stalls  H",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-1",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "ea: do a small part of the of the work per clock cycle  Disadvantages:  Ideal throughput is hard to achieve because of pipeline stalls  Hardware and power overhead (pipeline registers and control circuits)  Unbalanced pipeline stage delays => slowest stage determines clock frequency!  Makes interrupt/exception handling complicated  Total time to perform an operation is actually more than a non-pipelined processor! H&P CA:A QA (6th. Ed.) Classic Five-stage RISC Pipeline (assuming no stall) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Simple RISC pipeline. On each clock cycle, another instruction is fetched and begins its five-cycle execution. If an instruction is started every clock cycle, the performance will be up to five times that of a processor that is not pipelined. The names for the stages in the pipeline are the same as those used for the cycles in the unp",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-2",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "mes that of a processor that is not pipelined. The names for the stages in the pipeline are the same as those used for the cycles in the unpipelined implementation: IF = instruction fetch, ID = instruction decode, EX = execution, MEM = memory access, and WB = write-back. Instruction Fetch (IF) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Fetch the instruction whose address in currently in Program Counter (PC)  Perform V.A. to P.A. translation if needed  Query the cache  If not found in cache, get from memory  In-order execution processor stalls  Out-of-order execution processor might stall in case of blocking cache  Out-of-order execution processor continues in case of non-blocking cache  Update PC by adding 4 (for 32-bit addresses) or 8 (for 64-bit addresses) to it Pipeline Structure and Operations Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-3",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "addresses) or 8 (for 64-bit addresses) to it Pipeline Structure and Operations Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Edge-triggered flips-flops used in all registers  ID: probably the most complex step:  Decode the instruction  Register specifiers are at fixed locations in an instruction => simplified and efficient decoding (“Fixed-field decoding”)  Sign-extend the offset field (if needed)  Read the register fields to figure out possible dependencies with previous instructions  Compute possible branch target address by adding the sign-extended offset with PC Pipeline Structure and Operations (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Register file is accessed for read in ID and write in WB  Special circuit design ensures reading and writing completes in half clock cycle!  ID read: happens in 2nd half of clock cycle  WB ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-4",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "n WB  Special circuit design ensures reading and writing completes in half clock cycle!  ID read: happens in 2nd half of clock cycle  WB write: happens in 1st half clock cycle  This optimization is crucial to enable WB to ID data forwarding (described later) Pipeline Structure and Operations (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  EX stage: might perform different types of operations:  Register-register ALU operation  Register-immediate ALU operation  Calculate effective address for load/store  Determines condition for conditional branch (e.g. =, >)  The possible target has already been calculated in the ID stage! Pipeline Hazards Indian Institute of Technology Kharagpur  Pipelines in practice can never achieve the ideal speedup of n  Reason: Hazards  Potentially results in pipeline stalls  Types of Hazards:  Structural hazard  Caused by ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-5",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "hieve the ideal speedup of n  Reason: Hazards  Potentially results in pipeline stalls  Types of Hazards:  Structural hazard  Caused by conflict for specialized hardware units that take large number of clock cycles, e.g. FP units and divider circuits  Less common issue in modern processors  Avoidable easily: by compiler scheduling  Data hazard  Reason: dependency on the result of previous instruction  Control hazard  Reason: branches and other instructions that modify the PC Data Hazards Indian Institute of Technology Kharagpur  Assume i-th instruction occurs before j-th instruction, both use register x  Read After Write (RAW) hazard:  Instr. j reads x before write by instr. i is complete, thereby using wrong value of x  Can happen because WB is last pipeline stage!  Most common! Register R1 causes RAW hazard between 1st and 2nd and 1st and 3rd instructions OR: no hazard (",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-6",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "use WB is last pipeline stage!  Most common! Register R1 causes RAW hazard between 1st and 2nd and 1st and 3rd instructions OR: no hazard (why??) XOR: no hazard, far away (read happens after WB from ADD has completed) H&P CA:A QA (6th. Ed.) Data Hazards (contd.) Indian Institute of Technology Kharagpur  Assume i-th instruction occurs before j-th instruction, both use register x  Write After Read (WAR) hazard:  Instr. i reads x after write by instr. j, thereby using wrong value of x  Impossible in a simple 5-stage RISC pipeline  Can happen if instructions are executed out-of-order!  Write After Write (WAW) hazard:  Instr. i writes x after write by instr. j, thereby setting wrong value of x going forward  Impossible in a simple 5-stage RISC pipeline  Again, can happen if instructions are executed out-of-order, or for multiple execution units (described later)! Forwarding to Resol",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-7",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "peline  Again, can happen if instructions are executed out-of-order, or for multiple execution units (described later)! Forwarding to Resolve RAW Hazard Indian Institute of Technology Kharagpur  Forwarding (aka “bypassing”): hardware technique to resolve RAW hazard  EX/MEM pipeline register to ALU input feedback  MEM/WB pipeline register to ALU input feedback  Multiplexors at ALU inputs select correct operand (normal? feedback?) H&P CA:A QA (6th. Ed.) A set of instructions that depends on the add result uses forwarding paths to avoid the data hazard. The inputs for the sub and and instructions forward from the pipeline registers to the first ALU input. The or receives its result by forwarding through the register file, which is easily accomplished by reading the registers in the second half of the cycle and writing in the first half, as the dashed lines on the registers indicate. No",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-8",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "ed by reading the registers in the second half of the cycle and writing in the first half, as the dashed lines on the registers indicate. Notice that the forwarded result can go to either ALU input; in fact, both ALU inputs could use forwarded inputs from either the same pipeline register or from different pipeline registers. This would occur, for example, if the and instruction was and x6,x1,x4. Forwarding to Resolve RAW Hazard (contd.) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Forwarding of operand required by stores during MEM. The result of the load is forwarded from the memory output to the memory input to be stored. In addition, the ALU output is forwarded to the ALU input for the address calculation of both the load and the store (this isno different than forwarding to another ALU operation). If the store depended on an immediately preceding ALU operation (no",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-9",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "he store (this isno different than forwarding to another ALU operation). If the store depended on an immediately preceding ALU operation (not shown herein), the result would need to be forwarded to prevent a stall. Forwarding is Not Always Sufficient! Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) The load instruction can bypass its results to the and and or instructions, but not to the sub (cannot go back in time) => 1 cycle stall! What Happens When Forwarding is Insufficient? Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Special control circuit (“pipeline interlock”) inserts stall in the pipeline  Detects hazard and stalls pipeline until hazard is cleared Requires stall After stall insertion: and: uses forwarding or: forwarding not required Control Hazard Indian Institute of Technology Kharagpur  Usually, PC is automatically modified to PC + 4 (or",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-10",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "ng or: forwarding not required Control Hazard Indian Institute of Technology Kharagpur  Usually, PC is automatically modified to PC + 4 (or PC + 8)  Consider classic MIPS:  Whether the branch will be taken/not taken is not known till the end of the ID stage!  If the branch is taken, then the instruction currently in IF is incorrect!  Causes 1 cycle stall (pipeline must be frozen/flushed) after 1 clock cycle!  Can we do better?  Two simple solutions: Predicted-Branch-Not-Taken and Predicted- Branch-Taken  These two strategies are static, i.e. do not change during the execution of a branch instruction  Both of these cause: no stall if correct, 1 cycle stall if incorrect Example: Predicted-not-taken Scheme Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) The predicted-not-taken scheme and the pipeline sequence when the branch is untaken (top) and taken (bottom). When",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-11",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "ur H&P CA:A QA (6th. Ed.) The predicted-not-taken scheme and the pipeline sequence when the branch is untaken (top) and taken (bottom). When the branch is untaken, determined during ID, we fetch the fall-through and just continue. If the branch is taken during ID, we restart the fetch at the branch target. This causes all instructions following the branch to stall 1 clock cycle. Alternative: Delayed Branch Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  A compiler-based technique  Basic idea:  Find and insert an instruction between a branch instruction and the next instruction (in “branch delay slot”)  Execute the inserted instruction unconditionally  Inserted instruction must be such that the modified program is correct  Compiler must find an independent instruction to insert  Situation becomes complex if such an instruction cannot be found  Not popular nowadays",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-12",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "ler must find an independent instruction to insert  Situation becomes complex if such an instruction cannot be found  Not popular nowadays…..RISC-V does not have it Better Option: Dynamic Branch Prediction Indian Institute of Technology Kharagpur  In deeper and superscalar pipelines, branch penalty is more significant  In dynamic prediction:  Branch prediction buffer (aka branch history table) is maintained  Indexed by lower portion of recent branch instruction addresses  Stores actual outcome as a single bit: taken/not taken  To execute a branch:  Check table, expect the same outcome  Start fetching from fall-through or target  If wrong, flush pipeline and update prediction 1-bit Predictor: Shortcoming Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Inner loop branches are mis-predicted twice!  Mis-predict as taken on last iteration of inner loop  Then mis",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-13",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "gpur H&P CA:A QA (6th. Ed.)  Inner loop branches are mis-predicted twice!  Mis-predict as taken on last iteration of inner loop  Then mis-predict as not taken on first iteration of inner loop next time around Solution: 2-bit Predictor Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  A simple Finite State Machine  Idea: change prediction on two successive mis-predictions! Where to Detect Branch Condition? Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Old RISC architectures (e.g. classic MIPS) did branch register comparison and branch address calculation in ID stage (using a dedicated adder in ID stage)  Adv.: only 1 cycle branch misprediction penalty  Disadv.: if condition checking involves a register whose value would be set in EX stage, a data hazard exists!  Disadv.: slower ID stage  RISC-V approach: determine branch condition in EX stage, b",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-14",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "alue would be set in EX stage, a data hazard exists!  Disadv.: slower ID stage  RISC-V approach: determine branch condition in EX stage, but as before perform branch address calculation in ID stage (using a dedicated adder in ID stage)  Perform possibly redundant branch address calculation in ID stage  As if every instruction is a branch instruction (!)  Adv.: no data hazard of the type mentioned above is possible  Disadv.: higher energy consumption  Disadv.: 2 cycle branch misprediction penalty in RISC-V Basic RISC-V Pipeline (RV32I) Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Branch condition detector Forwarding in Basic RISC-V Pipeline Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Forwarding of results to the ALU requires the addition of three extra inputs on each ALU multiplexer and the addition of three paths to the new inputs. The paths ",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-15",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "to the ALU requires the addition of three extra inputs on each ALU multiplexer and the addition of three paths to the new inputs. The paths correspond to a bypass of: (1) the ALU output at the end of the EX, (2) the ALU output at the end of the MEM stage, and(3) the memory output at the end of the MEM stage. Examples: Dependences Detected by Pipeline Control Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Situations that the pipeline hazard detection hardware can see by comparing the destination and sources of adjacent instructions. This table indicates that the only comparison needed is between the destination and the sources on the two instructions following the instruction that wrote the destination. In the case of a stall, the pipeline dependences will look like the third case once execution continues (dependence overcome by forwarding). Of course, hazards that involv",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-16",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "eline dependences will look like the third case once execution continues (dependence overcome by forwarding). Of course, hazards that involve x0 can be ignored because the register always contains 0, and the preceding test could be extended to do this. Multicycle Execution Units Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Floating-point units are often multicycle  Latency: # of following instructions which (without stalling) cannot use the result of the current instruction  Usually: latency = # of execution unit pipeline stages – 1  Initiation Interval: # of clock cycles between issuing two instructions of the given type Combinational Divider Instruction Issue: an instruction allowed to move from ID to EX Example: Multicycle Pipeline Timing Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Combinational Divider The pipeline timing of a set of indepe",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-17",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "Pipeline Timing Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Combinational Divider The pipeline timing of a set of independent FP operations. The stages in italics show where data are needed, while the stages in bold show where a result is available. FP loads and stores use a 64-bit path to memory so that the pipelining timing is just like an integer load or store. Result available at the end of this stage add Example: Multicycle FP Pipeline Stalls due to RAW Hazards Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Combinational Divider A typical FP code sequence showing the stalls arising from RAW hazards. The longer pipeline substantially raises the frequency of stalls versus the shallower integer pipeline. Each instruction in this sequence is dependent on the previous and proceeds as soon as data are available, which assumes the pipeline has full bypa",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-18",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "struction in this sequence is dependent on the previous and proceeds as soon as data are available, which assumes the pipeline has full bypassing and forwarding. The fsd must be stalled an extra cycle so that its MEM does not conflict with the fadd.d. But this is easily avoidable, since fadd does not access the memory. Easily avoidable All pipelines have full forwarding and bypassing. Note: two instructions both trying to use the divider less than 25 clock cycles apart will lead to structural hazard! Example: Multicycle FP Pipeline Stalls due to Structural Hazard Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) Three instructions want to perform a write-back to the FP register file simultaneously, as shown in clock cycle 11. Note that although the fmul.d, fadd.d, and fld are in the MEM stage in clock cycle 10, only the flduses the memory, so no structural hazard exists for",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-19",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "although the fmul.d, fadd.d, and fld are in the MEM stage in clock cycle 10, only the flduses the memory, so no structural hazard exists for MEM. Structural Hazard No Structural Hazard Note: fdiv/div can cause structural hazard, must wait for 25 clock cycles before issuing next fdiv/div instruction! Note: structural hazards between integer registers and fp registers are minimal Example: Solving Structural Hazard in Multicycle FP Pipeline Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  In each pipeline, maintain a ring counter (with a single 1) to keep track of the clock cycle in which the register file write is to happen  Shift the 1 every clock cycle  In the ID stage (constant distance from WB for each pipeline), if there seems to be conflict, delay the instruction issue by 1 clock cycle Example: WAW Hazard in Multicycle FP Pipeline Indian Institute of Technology Kha",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-20",
+        "source": "Topic_3_Introduction_to_RISC-V_Pipelining.pdf",
+        "text": "o be conflict, delay the instruction issue by 1 clock cycle Example: WAW Hazard in Multicycle FP Pipeline Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.) WAW Hazard IF IDIF EX MEM WB  fld has WAW Hazard with fadd!  fld writes to register f2 before fadd, although fadd was issued earlier!  Soln-(1): (simple) use a shift register, detect the hazard and delay issue of fld till fadd enters MEM  Soln-(2): since fadd result is not used before fld, hence do not allow fadd to write its result (anyway it will be over-written)!",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-0",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "CS60003: High Performance Computer Architecture Instructor: Prof. Rajat Subhra Chakraborty Professor Dept. of Computer Science and Engineering Indian Institute of Technology Kharagpur Kharagpur, West Bengal, India 721302 E-mail: rschakraborty@cse.iitkgp.ac.in IIT KHARAGPUR Introduction and Course Logistics What is a Digital Computer? Indian Institute of Technology Kharagpur  (Modern) Definition: a programmable electronic device capable of storing and processing (digitized) information https://unsplash.com/s/photos/desktop-computer However, computers were not always “programmable”, nor “electronic”, nor “digital”! Computers Since Ancient Age Indian Institute of Technology Kharagpur  Abacus (China, ~3000 BC), still in use https://supermaths.co.uk/abacus-tool/  Pascaline (France, 1642), still usable https://commons.wikimedia.org/wiki/File:Pascaline-CnAM_823-1-IMG_1506-black.jpg  Jacquar",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-1",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "cus-tool/  Pascaline (France, 1642), still usable https://commons.wikimedia.org/wiki/File:Pascaline-CnAM_823-1-IMG_1506-black.jpg  Jacquard’s Loom (Jacquard, France, 1801) https://addiator.blogspot.com/2011/10/jacquards-loom-and-stored-programme.html  Analytical Engine (Babbage, Britain, 1837) https://commons.wikimedia.org/wiki/File:Babbages_Analytical_Engine,_1834-1871._(9660574685).jpg Computing in the 21st Century Indian Institute of Technology Kharagpur  Computers come in a bewildering variety….  The traditional role of a computer as an accelerator for “mathematical computations” is limited nowadays  A vast majority of computers are used nowadays to access information on the information, multimedia and entertainment  The exponential growth on the Internet and fast pace of VLSI development has helped Computer Technology Indian Institute of Technology Kharagpur  Performance imp",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-2",
+        "source": "Topic_1_Introduction.pdf",
+        "text": " on the Internet and fast pace of VLSI development has helped Computer Technology Indian Institute of Technology Kharagpur  Performance improvements caused by:  Improvements in semiconductor technology  Transistor size decrease, clock speed increase, …..  Improvements in Computer Architecture  Enabled by platform-independent OSes (e.g., UNIX, Linux, ….)  RISC architectures (explicit, e.g., MIPS/RISC-V, or implicit e.g., x86/x86-64)  Together have enabled:  Lightweight computers  Productivity-based managed/interpreted programming languages Improvement to Single Processor Performance Indian Institute of Technology Kharagpur For SPEC integer benchmarks Factor of 10,000 improvement over 40 years (1978-2018)! However, rate of improvement is decreasing in recent past! Clock speed has almost stagnated! H&P CA:A QA (6th. Ed.) Parallelism Indian Institute of Technology Kharagpur  Parall",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-3",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "asing in recent past! Clock speed has almost stagnated! H&P CA:A QA (6th. Ed.) Parallelism Indian Institute of Technology Kharagpur  Parallelism in Computer Architecture  Instruction-Level Parallelism (ILP)  exploited by almost all modern processors  Thread-Level Parallelism  exploited by multi-core processors  Data-level Parallelism  exploited by Vector architectures, Graphic Processor Units (GPUs), multimedia extensions of instruction sets  Request-Level Parallelism  exploited by clusters and warehouse-scale computers  We will cover the first two types of parallelism in class  For data-level parallelism: CS60104 (High Perf. Para. Prog.) Flynn’s Taxonomy (1966) Indian Institute of Technology Kharagpur  Single instruction stream, single data stream (SISD)  Basic approach till ~2004  Exploited by almost all modern processors  Uses ILP techniques for high performance  Singl",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-4",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "ata stream (SISD)  Basic approach till ~2004  Exploited by almost all modern processors  Uses ILP techniques for high performance  Single instruction stream, multiple data streams (SIMD)  Vector architectures  Multimedia extensions  Graphics processor units  Multiple instruction streams, single data stream (MISD)  No commercial implementation  Multiple instruction streams, multiple data streams (MIMD)  Tightly-coupled MIMD (e.g. multi-core processors)  Loosely-coupled MIMD RISC-V Instruction Set Architecture (ISA) Indian Institute of Technology Kharagpur  RISC-V introduced at UC Berkeley (Prof. Patterson and his team)  Classic RISC design  Load-Store design  Plenty of general-purpose registers  Novelty: extensible for advanced features  RISC-V Registers (32 g.p., 32 f.p.) Register Name Use Saver x0 zero constant 0 n/a x1 ra return addr caller x2 sp stack ptr callee x3 g",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-5",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "es  RISC-V Registers (32 g.p., 32 f.p.) Register Name Use Saver x0 zero constant 0 n/a x1 ra return addr caller x2 sp stack ptr callee x3 gp gbl ptr x4 tp thread ptr x5-x7 t0-t2 temporaries caller x8 s0/fp saved/ frame ptr callee Register Name Use Saver x9 s1 saved callee x10-x17 a0-a7 arguments caller x18-x27 s2-s11 saved callee x28-x31 t3-t6 temporaries caller f0-f7 ft0-ft7 FP temps caller f8-f9 fs0-fs1 FP saved callee f10-f17 fa0-fa7 FP arguments callee f18-f27 fs2-fs21 FP saved callee f28-f31 ft8-ft11 FP temps caller H&P CA:A QA (6th. Ed.) Trends in Technology Indian Institute of Technology Kharagpur  Integrated circuit technology (Moore’s Law)  Transistor density: 35%/year  Die size: 10-20%/year  Integration overall: 40-55%/year  DRAM capacity: 25-40%/year (slowing)  8 Gb (2014), 16 Gb (2019), possibly no 32 Gb  Flash capacity: 50-60%/year (most promising!)  8-10X cheaper/b",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-6",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "city: 25-40%/year (slowing)  8 Gb (2014), 16 Gb (2019), possibly no 32 Gb  Flash capacity: 50-60%/year (most promising!)  8-10X cheaper/bit than DRAM  Magnetic disk capacity: recently slowed to less than 5%/year  8-10X cheaper/bit then Flash  200-300X cheaper/bit than DRAM Bandwidth and Latency Indian Institute of Technology Kharagpur  “Bandwidth”/”Throughput”  Total work done in a given time  32,000-40,000X improvement for processors  300-1200X improvement for memory and disks  “Latency”/”Response Time”  Time between start and completion of an event  50-90X improvement for processors  6-8X improvement for memory and disks H&P CA:A QA (6th. Ed.) Dynamic Energy and Power Indian Institute of Technology Kharagpur  Dynamic energy  Transistor switch from 0 → 1 or 1 → 0  ½ x Capacitive load x Voltage2  Dynamic power  ½ x Capacitive load x Voltage2 x Frequency switched  Redu",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-7",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "tor switch from 0 → 1 or 1 → 0  ½ x Capacitive load x Voltage2  Dynamic power  ½ x Capacitive load x Voltage2 x Frequency switched  Reducing clock rate reduces power, not energy  Intel 80386 consumed ~2 W  3.3 GHz Intel Core i7 consumes 130 W  Heat must be dissipated from 1.5 x 1.5 cm chip  This is the limit of what can be cooled by air H&P CA:A QA(6th. Ed.) Static Power Indian Institute of Technology Kharagpur  Static power consumption  25-50% of total power  Currentstatic x Voltage  Scales with number of transistors  To reduce: power gating H&P CA:A QA (6th. Ed.) Reducing Power Indian Institute of Technology Kharagpur H&P CA:A QA (6th. Ed.)  Techniques for reducing power:  Do nothing well  Dynamic Voltage-Frequency Scaling  Low power state for DRAM, disks  Overclocking, turning off cores What will We Learn in This Course? Indian Institute of Technology Kharagpur  Pri",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-8",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "er state for DRAM, disks  Overclocking, turning off cores What will We Learn in This Course? Indian Institute of Technology Kharagpur  Principles and techniques of high-level design (“architecture”) and some low- level hardware details (“microarchitecture”) of modern CPUs  This is PG level course that assumes you have already been exposed to basics of digital logic, computer organization, Instruction Set, etc.  e.g. you understand what is a register, an ALU, assembly language programs, etc.  Quantitative analysis would be emphasized throughout the course  Always keep a calculator handy   Analysis would be primarily based on experimental/simulation data  Focus on understanding how processor design has evolved to improve performance Course Logistics Indian Institute of Technology Kharagpur  Programming (simulation) will be covered  gem5 (architectural simulator) and cacti (cache",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-9",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "istics Indian Institute of Technology Kharagpur  Programming (simulation) will be covered  gem5 (architectural simulator) and cacti (cache simulator)  Some solved examples will be provided  Teacher’s assessment: 40 marks weightage  One Class Test: before mid-sem, 20 marks weightage and ~1 hour duration  Class Test will be announced 7-10 days in advance  One programming assignment (after mid-sem, 20 marks weightage)  Mid-semester Exam: 30 marks weightage  Pen and paper  End-semester Exam: 30 marks weightage  Pen and paper Textbook and Pre-requisite Indian Institute of Technology Kharagpur  Required Textbook: Computer Architecture: A Quantitative Approach (6th ed.) [Indian edition] by John L. Hennessy and David A. Patterson Publisher: Morgan Kaufman  Example Architecture: RISC-V  Pre-requisite: Appendix-A, Appendix-C and Appendix-B (in that order)  You must study this thorou",
+        "content_type": "pdf"
+      },
+      {
+        "chunk_id": "1-10",
+        "source": "Topic_1_Introduction.pdf",
+        "text": "n Kaufman  Example Architecture: RISC-V  Pre-requisite: Appendix-A, Appendix-C and Appendix-B (in that order)  You must study this thoroughly!  Other study materials:  Class notes  Handouts  Online resources for simulators, etc.  Don’t worry if you do not have all the pre-requisite knowledge, we will cover the background as needed!",
+        "content_type": "pdf"
+      }
+    ],
+    "quiz": []
+  },
+  "9ae9839a-8c24-4611-87df-50fc1b450274": {
+    "created_at": "2026-04-01T11:14:49.406202+00:00",
+    "documents": [
+      {
+        "name": "20240806170241.mp4",
+        "content_type": "video",
+        "status": "processed",
+        "chars": 7,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1-0",
+        "source": "20240806170241.mp4",
+        "text": "you you",
+        "content_type": "video"
+      }
+    ],
+    "quiz": []
+  },
+  "5f9e9bb8-e5dd-485f-9ce5-0ab546e246fa": {
+    "created_at": "2026-04-01T11:16:11.391403+00:00",
+    "documents": [
+      {
+        "name": "https://youtu.be/ZpZZvIOcdwE?si=-MMFKcUG_DAnxxqc",
+        "content_type": "url_video",
+        "status": "processed",
+        "chars": 278,
+        "chunks": 1,
+        "warning": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "url-1-0",
+        "source": "https://youtu.be/ZpZZvIOcdwE?si=-MMFKcUG_DAnxxqc",
+        "text": "கொள்ளை வைத்தியினராக் ஓர்மாதனே அவிட்டு இருக்கலாணா நலயல் ஒன்று என்ன நாதியுடனன பராணி, usurai… எடுது விஷுக்க வராலே… அளகிய் திர் கோல பாட்டு.. எடு எட்டிம் வேல் பாட்டு… அப்போல்லாம் இங்காயா என்னை காட்டு… வேல் புட்டானும் ஒரு தாட்டு… அவா சாவான வெடு… பார் ச வெட்டில் நானம் போலேண்டு கேட்டு…",
+        "content_type": "url_video"
+      }
+    ],
+    "quiz": []
   }
 }

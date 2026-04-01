@@ -90,6 +90,20 @@
 - Added source-link content type selector in UI (`Auto`, `Video`, `Audio`, `PDF`, `Image`, `ZIP`, `Text/Webpage`).
 - Verified on provided YouTube URL: URL ingestion now indexes chunks successfully.
 
+### Follow-up iteration - recommendation relevance and local video robustness
+- Reworked recommendation engine to be topic-driven instead of generic fallback-heavy links.
+  - Added domain mapping for computer architecture / memory hierarchy / cache coherence / HPC.
+  - Added dynamic search/video/scholar links generated from extracted topics.
+  - Removed irrelevant fixed fallback behavior (e.g., unrelated channel defaults).
+- Strengthened local video extraction fallback:
+  - Added direct source-video transcription fallback when ffmpeg audio extraction path fails.
+  - Upgraded faster-whisper model usage to cached `base` model for better transcription quality.
+- UI polish:
+  - Long recommendation links now wrap instead of overflowing cards.
+- Validation:
+  - Backend tests: `10 passed`.
+  - Frontend production build: successful.
+
 ### Improvement notes
 - Baseline mode works without paid API keys.
 - Optional capabilities are clearly documented and toggled by environment/system dependencies.

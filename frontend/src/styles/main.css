@@ -220,6 +220,8 @@ textarea {
 
 a {
   color: #1455a5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .quiz-stack {
